@@ -1,0 +1,526 @@
+emp_id,full_name,age,salary_usd,city,department,join_date,performance_score,is_active
+1393,Laila Ibrahim,twenty,1486.32$,GIZA,Sales,2019/03/12,4.09,YES
+1310,Hana Zaki,28,"3,448",Giza,Unknown,2022/09/12,2.35,YES
+1033,LAILA ZAKI,59,4134.78$,N/A,HR,2020.12.26,-1.5,maybe
+1100,  Ali Hassan  ,53,999999,N/A,Marketing,2024-02-23,2.97,
+1192,karim mostafa,26,3489.53,   ,Unknown,09-03-2021,3.29,Yes
+1423,Salma Khaled,52,1281.65,Tanta,Operations,2022-04-18,1.01,Yes
+1255,nourhan zaki,37,"1,262",cairo,IT,2021/12/08,4.64,0
+1190,AHMED TAREK,30,"3,037",Alexandria,it,2022.04.21,3.25,true
+1429,sara fathy,42,2353.74$,,,2020-09-15,3.87,YES
+1414,   ,53,1707.83$,GIZA,,2019.11.28,3.75,false
+1097,Salma Saeed,39,"1,914",,Marketing,2021/12/18,1.91,No
+1208,  Nourhan Fathy  ,28,1589.90$,Mansoura,HR,2023-10-04,4.96,Yes
+1371,NOURHAN TAREK,46,743,alexandria,,2024-10-06,1.25,YES
+1342,Mostafa Adel,37,"3,832", CAIRO ,hr,14-04-2021,4.69,maybe
+1029,KARIM MOSTAFA,57,3251.39$,Mansoura,HR,2019.01.20,2.19,YES
+1083,   ,150,999999,Alex,IT,2024-99-99,3.37,false
+1135,nourhan gamal,45,"1,668",Alex,,2024-01-24,4.26,no
+1401,  Omar Reda  ,33,3894.97$,alexandria,IT,2019-03-17,4.11,Yes
+1450,Mostafa Gamal,49,$902.19,Alexandria,hr,23-06-2020,2.87,No
+1349,sara tarek,N/A,747.02$,GIZA,it,2024-06-26,2.59,Yes
+1184,  Mostafa Reda  ,55,"1,026",,IT,19-08-2019,2.79,
+1008,Sara Fathy,26,"1,452",N/A,Unknown,25-12-2025,2.09,FALSE
+1076,HANA TAREK,,3180.46,cairo,IT,02-12-2020,4.96,FALSE
+1372,  Nourhan Nabil  ,59,"2,274",   ,Operations,2022/10/27,4.07,false
+1019,SARA REDA,46,3318.36$,alexandria,Marketing,2025/10/03,4.65,false
+1335,Mahmoud Khaled,33,2223.42,Tanta,,2022/07/02,1.84,No
+1132,  Ahmed Nabil  ,51,1963.84$, CAIRO ,Marketing,2021-11-26,4.32,No
+1465,Laila Adel,55,3138.79$,Giza,hr,2025.06.11,3.84,FALSE
+1318,youssef reda,38,"4,119",alexandria,Sales,26-11-2022,3.35,yes
+1304,  Karim Mansour  ,37,"$4,181.75",Alex,Unknown,2021-11-01,2.43,YES
+1194,  Ahmed Mostafa  ,150,1762.40,Alexandria,HR,2023-10-17,2.54,NO
+1119,mona mostafa,56,3076.34$,Mansoura,Marketing,2024.09.23,N/A,
+1474,  Ahmed Zaki  ,37,"2,498",cairo,,2024.11.17,1.88,FALSE
+1403,  Nourhan Samir  ,55,1901.73$,N/A,Marketing,2020/10/20,1.11,
+1004,Dina Mostafa,38,2888.33,   ,,25-01-2019,2.58,No
+1160,MOSTAFA SAMIR,55,"2,192",N/A,hr,2025.09.03,2.04,yes
+1039,Youssef Reda,43,"$4,284.59", CAIRO ,IT,2019-01-19,1.91,yes
+1444,Mostafa Ali,37,"$2,009.80",N/A,hr,2023-07-24,2.35,yes
+1370,  Tarek Hassan  ,56,"3,740",Alexandria,,2024-06-18,1.55,
+1041,,34,"$1,430.56",   ,it,15-02-2020,8.0,true
+1150,Laila Tarek,54,2715.93$,alexandria,IT,2024-06-02,1.56,1
+1336,Youssef Tarek,25,"$3,297.46",Alexandria,,2024-99-99,3.92,no
+1388,Youssef Ali,N/A,999999,,Finance,2025/03/04,,No
+1092,Dina Tarek,40,1382.05,   ,SALES,2023.02.24,2.82,No
+1015,  Ali Hassan  ,22,3142.65,Alexandria,IT,32/13/2023,3.99,No
+1405,Laila Adel,49,3582.63,alexandria,it,2025/02/06,8.0,YES
+1173,MONA SAMIR,49,N/A,Cairo,Operations,01-11-2021,1.17,TRUE
+1227,  Laila Khaled  ,twenty,"3,252",Cairo,IT,2025.01.09,1.88,NO
+1399,salma reda,57,"$1,448.59",alexandria,,2023-12-16,3.18,true
+1139,DINA TAREK,33,"$2,644.22",Tanta,,,,Yes
+1383,MAHMOUD MOSTAFA,59,pending,Cairo,Unknown,2025-07-02,3.65,maybe
+1487,ahmed saeed,44,2977.79,Mansoura,,11-03-2024,1.36,FALSE
+1497,  Youssef Reda  ,41,"$3,080.81",   ,HR,2020/05/18,,yes
+1115,hana ibrahim,30,2887.77$,Cairo,HR,2019-07-21,2.25,YES
+1070,  Hana Nabil  ,22,3478.33$,Alex,hr,2023.05.11,4.66,FALSE
+1445,Sara Ibrahim,37,"4,143",Alex,it,2022.10.10,2.22,false
+1494,  Dina Reda  ,,"1,944",Alex,hr,2023.02.27,1.68,YES
+1429,sara fathy,42,2353.74$,,,2020-09-15,3.87,YES
+1263,Salma Tarek,38,999999,,Operations,2023-01-17,3.94,0
+1152,dina adel,??,"$1,230.32",,Operations,17-10-2022,1.38,YES
+1359,  Tarek Saeed  ,53,   ,Mansoura,it,2022.08.09,1.65,
+1339,mahmoud fathy,26,4285.59,N/A,Operations,32/13/2023,3.04,YES
+1182,  Ali Reda  ,,825,Alexandria,Operations,17-06-2022,4.92,0
+1466,KARIM GAMAL,46,2387.00,,Marketing,2019-08-12,3.52,Yes
+1040,SARA ZAKI,0,2457.22$,,it,2024/12/05,2.61,maybe
+1469,dina ali,47,"$2,318.35",,IT,2024.02.20,N/A,No
+1462,SALMA MANSOUR,54,"3,653",Giza,Unknown,2024/06/08,1.05,Yes
+1495,OMAR IBRAHIM,21,2292.16$, CAIRO ,Operations,09-06-2020,15.0,0
+1422,   ,55,1114.05$,Alexandria,it,2021/11/05,3.52,no
+1142,DINA HASSAN,39,$900.53,GIZA,,2024.05.04,2.49,
+1424,  Mostafa Samir  ,35,3044.34,Cairo,,2021/03/19,1.43,
+1299,dina adel,52,"3,300",Cairo,Finance,2020.05.22,1.49,Yes
+1021,,42,719,Tanta,SALES,2021-12-05,2.09,0
+1484,MOSTAFA KHALED,55,"1,058",   ,Unknown,25-05-2019,4.23,NO
+1013,Salma Ibrahim,51,"1,606",Tanta,Operations,2019.02.01,3.23,FALSE
+1096,MOSTAFA GAMAL,150,"$2,930.16",Tanta,HR,invalid_date,1.33,1
+1307,OMAR ALI,25,3304.35,Alexandria,Operations,2021/06/19,15.0,
+1339,mahmoud fathy,26,4285.59,N/A,Operations,32/13/2023,3.04,YES
+1028,  Tarek Tarek  ,31,3466.78,,Operations,2023.09.24,3.93,true
+1373,mahmoud tarek,43,-500,Alex,it,2019.05.02,3.31,1
+1254,mahmoud tarek,43,3063.41$,Mansoura,Unknown,2019/06/10,3.54,true
+1129,AHMED ZAKI,46,-1200,Alexandria,,2021-09-20,4.14,
+1193,Ali Khaled,32,1052.49$,Tanta,IT,2019/08/23,2.02,FALSE
+1357,KARIM FATHY,50,2090.28,Cairo,,2025.10.19,3.35,maybe
+1128,Dina Gamal,??,1134.73$,Alex,IT,2020-02-13,1.26,true
+1175,Salma Reda,31,2047.57,alexandria,hr,2025.02.24,1.57,No
+1323,Sara Zaki,0,"3,254",Mansoura,Marketing,2025-05-11,2.53,
+1258,  Dina Mansour  ,32,"$3,924.93",,HR,2020.02.07,2.9,Yes
+1017,  Ahmed Nabil  ,39,"3,597",Cairo,,06-05-2023,4.81,
+1141,   ,40,4009.62,N/A,HR,,3.24,
+1478,,33,1416.73,,it,16-02-2021,,TRUE
+1172,  Ahmed Ali  ,-5,3207.43,Tanta,it,2023/10/14,1.46,no
+1250,SARA MOSTAFA,58,999999,   ,Unknown,2021-10-03,3.28,
+1034,Ahmed Khaled,45,"$1,472.02",Tanta,,2023/05/16,4.68,true
+1268,sara saeed,33,"3,575",Giza,IT,2022/09/20,1.49,true
+1214,,??,1382.18$,alexandria,Sales,22-03-2021,2.24,YES
+1453,AHMED GAMAL,42,pending,Alexandria,,2020.07.17,8.0,0
+1187,Tarek Reda,22,-500,cairo,hr,2024.11.03,-1.5,
+1253,KARIM MOSTAFA,48,1425.38$,Alex,,2024.01.10,3.02,FALSE
+1052,Mostafa Nabil,31,2963.80$,N/A,IT,2022/12/18,4.96,Yes
+1027,  Ahmed Ali  ,49,N/A,,HR,2025.01.26,3.73,
+1397,LAILA REDA,210,pending,GIZA,Operations,2019-12-10,1.03,0
+1404,Sara Samir,150,1606.62,   ,Marketing,2023-11-06,3.48,1
+1390,Youssef Mostafa,26,3812.22,Cairo,HR,08-09-2021,2.43,
+1161,MAHMOUD TAREK,999,"3,972",N/A,HR,2025-11-20,,false
+1313,tarek khaled,58,2218.35$,alexandria,IT,2019-10-10,3.33,1
+1369,karim adel,41,4382.29, CAIRO ,it,2020.02.06,2.95,NO
+1242,  Dina Ibrahim  ,N/A,pending,Mansoura,Finance,2022-04-25,,
+1459,Mostafa Zaki,34,"$1,069.88",alexandria,HR,2020/11/16,,FALSE
+1066,OMAR SAEED,38,"3,788",,,2021.07.23,2.38,
+1354,  Dina Tarek  ,30,"2,344",alexandria,SALES,22-01-2022,1.35,Yes
+1223,ali adel,43,"$2,231.50",,Finance,2020-10-09,,
+1241,Nourhan Mostafa,42,2491.87$,alexandria,Operations,2023/03/19,2.94,FALSE
+1228,  Hana Samir  ,30,N/A, CAIRO ,hr,28-09-2025,2.74,NO
+1212,Sara Adel,39,$727.96,Mansoura,Unknown,N/A,2.64,No
+1448,dina reda,51,"$1,643.36",GIZA,hr,2023-06-27,1.14,
+1330,  Hana Mostafa  ,43,"4,157",Cairo,,2019-10-18,2.14,1
+1000,ALI REDA,41,1208.38$,,Finance,2021/06/21,4.75,Yes
+1477,ahmed tarek,29,pending,Alexandria,,2025-03-10,,0
+1044,,42,,Alex,Operations,2024/02/17,2.29,false
+1362,Omar Hassan,37,"2,280", CAIRO ,Unknown,2020.03.08,3.41,
+1460,SALMA SAEED,29,"$2,365.74",cairo,,2023-06-28,1.78,No
+1385,  Salma Ali  ,24,1395.58$,alexandria,Sales,invalid_date,2.61,yes
+1038,MOSTAFA ALI,45,3884.26,Cairo,it,,N/A,1
+1332,Tarek Hassan,39,1753.42,Cairo,,08-12-2020,2.74,
+1492,tarek samir,21,"2,726",   ,Finance,2019/09/22,4.43,NO
+1054,hana ibrahim,59,4108.70,alexandria,IT,2025-01-25,2.54,
+1261,DINA MOSTAFA,twenty,920.86$,Tanta,Operations,2023-08-02,2.39,Yes
+1302,hana mansour,44,"4,177",alexandria,Finance,2023/04/22,4.98,No
+1002,YOUSSEF IBRAHIM,,3752.75,Tanta,Sales,2022.12.07,1.14,
+1303,  Ahmed Saeed  ,58,604.34$,,Sales,2021/07/14,4.61,no
+1325,Dina Saeed,40,"$3,710.30",Tanta,Marketing,2025-12-15,2.4,FALSE
+1085,KARIM NABIL,51,1102.59$,Alex,Marketing,2022-02-14,1.03,
+1407,NOURHAN SAEED,47,2334.87$,Alex,Unknown,2025-12-02,3.84,maybe
+1245,Hana Adel,,3494.79$,   ,Operations,2024.10.17,3.39,false
+1094,  Laila Samir  ,30,4270.83,cairo,IT,2023.01.13,2.29,1
+1178,,50,-1200,,Sales,2023/03/23,4.31,yes
+1277,,48,"2,640", CAIRO ,Finance,2019.04.17,4.2,TRUE
+1380,  Hana Saeed  ,31,1674.71,Giza,Finance,10-03-2023,3.95,TRUE
+1346,sara mansour,45,"4,191", CAIRO ,Operations,2019-05-10,15.0,true
+1441,omar zaki,??,,   ,Sales,2023/08/08,3.08,true
+1133,  Laila Reda  ,37,3599.97,Mansoura,it,2021/01/04,1.28,NO
+1276,  Ali Ali  ,35,1134.65$,N/A,Operations,2019/10/05,2.38,maybe
+1401,  Omar Reda  ,33,3894.97$,alexandria,IT,2019-03-17,4.11,Yes
+1134,dina reda,56,"$4,421.88",,Sales,2022/02/11,4.71,no
+1498,  Ahmed Reda  ,40,"4,261",N/A,IT,2023.10.22,2.27,maybe
+1392,  Hana Gamal  ,47,"2,355", CAIRO ,IT,22-05-2020,4.53,No
+1438,Mona Zaki,23,"3,686",N/A,SALES,21-09-2023,3.27,Yes
+1189,OMAR MOSTAFA,47,   ,Giza,IT,2024-05-13,2.66,NO
+1151,sara fathy,59,843,alexandria,,2021.03.17,4.49,false
+1231,  Ahmed Tarek  ,28,N/A,Cairo,Operations,2021-09-07,4.66,TRUE
+1317,YOUSSEF HASSAN,50,2476.98,   ,SALES,2025-09-22,,yes
+1010,  Hana Adel  ,22,"1,178",Cairo,Unknown,22-12-2020,4.63,YES
+1289,Nourhan Reda,50,-500,Mansoura,HR,03-10-2020,,1
+1032,ali mostafa,47,917.26,alexandria,HR,2023.01.22,4.63,
+1247,ahmed fathy,46,4338.14,N/A,SALES,2021/06/03,3.11,0
+1420,Hana Khaled,12,0,,hr,2022.04.04,1.66,NO
+1086,Ahmed Ibrahim,0,2705.94$,alexandria,HR,02-09-2020,1.72,TRUE
+1331,mahmoud mansour,55,,cairo,IT,2023.03.01,2.98,
+1464,dina mostafa,23,3998.81,Cairo,Operations,2024-04-07,3.98,No
+1085,KARIM NABIL,51,1102.59$,Alex,Marketing,2022-02-14,1.03,
+1103,Tarek Gamal,32,"3,892",GIZA,,2024-12-27,,Yes
+1426,hana ali,32,1394.65,N/A,Operations,2024.03.14,1.67,0
+1410,Hana Nabil,58,"3,100",Alexandria,SALES,2025-06-16,3.65,false
+1006,NOURHAN NABIL,42,2441.64,N/A,HR,14-07-2020,N/A,maybe
+1018,YOUSSEF REDA,41,1647.05$,cairo,Operations,2024.10.03,,maybe
+1454,DINA SAMIR,12,"3,320",alexandria,it,2025/11/22,4.68,0
+1294,Laila Hassan,50,3318.94,,SALES,20-04-2024,1.92,YES
+1196,Ali Hassan,27,0,   ,SALES,2023/12/08,4.56,0
+1278,Youssef Tarek,210,1482.47$,cairo,IT,2021.11.28,8.0,
+1475,mahmoud ibrahim,56,"$1,056.55",   ,Sales,21-02-2021,4.88,No
+1125,  Sara Saeed  ,52,"3,016",Giza,HR,2023/03/02,2.94,Yes
+1337,KARIM SAMIR,38,1821.74, CAIRO ,SALES,2021.08.09,2.29,YES
+1071,omar samir,44,3457.03,Tanta,hr,20-03-2021,4.82,FALSE
+1107,AHMED ALI,34,"$3,139.81",N/A,,2024-09-01,4.01,TRUE
+1105,Sara Saeed,43,"1,145",N/A,hr,2020.12.23,1.38,No
+1417,  Nourhan Samir  ,46,$657.12, CAIRO ,Finance,2021/01/19,3.3,Yes
+1457,laila adel,45,4154.23$,   ,,2021.12.11,4.58,
+1143,karim ali,48,"4,494",alexandria,IT,16-04-2022,8.0,maybe
+1136,SALMA IBRAHIM,33,"$4,415.75",GIZA,Marketing,22-06-2021,3.16,
+1340,SALMA KHALED,34,$928.60,GIZA,Marketing,2021.04.16,4.21,
+1165,MONA NABIL,29,3209.88,cairo,Finance,2023.07.15,2.74,maybe
+1167,SARA GAMAL,28,876.64,cairo,IT,32/13/2023,N/A,0
+1284,  Nourhan Gamal  ,24,1255.99,cairo,HR,09-11-2025,4.54,No
+1065,NOURHAN HASSAN,34,"3,747",Alexandria,hr,2023/07/16,N/A,yes
+1351,Laila Reda,55,2310.73$,Alexandria,HR,2020/01/16,2.19,
+1170,Mostafa Mansour,39,4139.68,,,2019.10.07,1.01,FALSE
+1099,Nourhan Hassan,56,N/A,Alexandria,it,2022/06/07,2.14,
+1171,   ,43,pending,cairo,it,2024/01/04,15.0,0
+1365,mona mostafa,??,"3,872",cairo,hr,2024.03.23,4.42,
+1062,LAILA ZAKI,27,861.60$, CAIRO ,Unknown,2024-01-13,3.26,Yes
+1057,SARA GAMAL,56,1582.02,Alexandria,Unknown,08-06-2024,4.79,0
+1219,  Mostafa Adel  ,24,698, CAIRO ,Finance,2019.02.23,3.0,1
+1251,OMAR ADEL,31,pending,Alex,HR,32/13/2023,3.82,true
+1416,sara tarek,??,"4,306",Cairo,IT,2019-05-20,1.67,
+1468,Mahmoud Samir,45,4079.03$,alexandria,HR,2025/05/23,3.59,true
+1080,Nourhan Adel,30,,Tanta,Operations,2021-08-06,N/A,no
+1472,SALMA SAMIR,43,0,,SALES,2021/04/19,3.16,FALSE
+1320,   ,??,"$2,641.27",,Marketing,15-11-2025,1.81,maybe
+1120,  Salma Khaled  ,twenty,2705.83,N/A,Sales,08-02-2024,3.43,0
+1153,  Ahmed Fathy  ,59,"$3,806.20",,HR,2021/08/12,-1.5,true
+1368,  Nourhan Fathy  ,34,"$3,315.15",   ,Marketing,2019-10-26,2.21,YES
+1240,Karim Fathy,21,,,Operations,2021.05.11,4.53,1
+1131,AHMED ZAKI,39,999999,Cairo,Marketing,25-08-2023,1.29,No
+1034,Ahmed Khaled,45,"$1,472.02",Tanta,,2023/05/16,4.68,true
+1377,Mostafa Nabil,30,"$1,659.05",cairo,,2025.08.28,3.5,true
+1235,  Karim Mansour  ,25,"$1,982.26",Tanta,Marketing,2019/05/09,3.01,1
+1036,youssef mostafa,46,"1,495",   ,Sales,2021-06-17,4.26,0
+1480,  Sara Khaled  ,57,2624.18,Mansoura,IT,2021/06/18,2.34,
+1114,  Youssef Samir  ,29,1281.62,,,2019-10-27,3.93,true
+1361,NOURHAN MOSTAFA,29,"2,547",Alex,Marketing,2022/10/25,4.85,Yes
+1498,  Ahmed Reda  ,40,"4,261",N/A,IT,2023.10.22,2.27,maybe
+1116,Mahmoud Fathy,45,1132.12,cairo,HR,2023-07-09,,YES
+1149,hana nabil,43,2804.79$, CAIRO ,Operations,2022-09-09,1.9,false
+1104,youssef adel,,4242.11,Cairo,IT,2022-10-20,3.74,
+1301,SARA ALI,44,3070.31,N/A,it,invalid_date,1.66,no
+1074,TAREK ZAKI,46,N/A,Giza,IT,26-06-2023,,no
+1016,  Ahmed Ali  ,12,"$1,576.80",alexandria,SALES,27-08-2024,3.01,0
+1126,Nourhan Reda,29,"$1,073.40",N/A,HR,2022.01.04,4.26,no
+1118,YOUSSEF ZAKI,28,"$3,138.42",   ,,2024.02.23,3.23,Yes
+1053,  Omar Ali  ,49,-500,Alex,,05-05-2023,3.09,true
+1440,Mona Reda,N/A,-500,Tanta,SALES,01-01-2021,1.85,NO
+1035,mona ibrahim,34,"$4,483.74",alexandria,HR,2019/11/12,4.56,0
+1211,  Youssef Gamal  ,55,3874.67,   ,Marketing,2025-10-08,4.12,false
+1111,karim samir,41,629.50$,Alex,,19-11-2022,2.92,YES
+1398,sara hassan,37,3257.00$, CAIRO ,,2025/07/02,4.95,YES
+1394,,29,2488.27, CAIRO ,SALES,2023-12-20,4.0,false
+1361,NOURHAN MOSTAFA,29,"2,547",Alex,Marketing,2022/10/25,4.85,Yes
+1051,  Hana Mansour  ,999,2476.45$, CAIRO ,IT,2020/05/23,2.29,Yes
+1271,AHMED KHALED,41,3204.68$,Giza,,2024/03/24,3.48,TRUE
+1344,Dina Adel,54,1993.05,,it,2025/07/25,N/A,1
+1134,dina reda,56,"$4,421.88",,Sales,2022/02/11,4.71,no
+1266,MONA TAREK,33,2941.10,Alexandria,hr,2024-04-01,1.38,false
+1311,  Dina Nabil  ,33,3338.22,Alexandria,SALES,2019/07/14,4.74,no
+1084,  Nourhan Hassan  ,53,"3,710",   ,IT,2019-11-13,1.42,FALSE
+1244,dina gamal,29,pending,cairo,Finance,2019-04-08,4.13,
+1409,MAHMOUD ADEL,21,"2,703",Giza,IT,03-04-2024,4.31,0
+1180,Omar Fathy,41,2775.06$,Cairo,,13-03-2023,1.83,
+1226,LAILA REDA,53,2875.87$,Alexandria,Unknown,01-04-2023,8.0,TRUE
+1236,YOUSSEF FATHY,43,2216.61$,alexandria,Operations,2023.07.13,1.92,no
+1232,Nourhan Gamal,58,"2,326",,Sales,2020.02.22,1.09,true
+1290,  Karim Ali  ,22,"$2,236.55",,Unknown,2021-02-03,4.79,NO
+1031,Tarek Tarek,59,817.90$,Giza,Unknown,2025/12/09,4.47,1
+1158,salma mostafa,210,4130.90$,cairo,,2025-06-17,4.37,FALSE
+1275,hana reda,40,"1,751",Giza,IT,2020-03-26,4.32,1
+1011,youssef zaki,52,915,,IT,2023/04/02,4.27,yes
+1473,AHMED REDA,54,N/A,Cairo,SALES,2024/08/07,2.62,1
+1366,Sara Zaki,33,"1,066",Alexandria,Unknown,08-03-2023,3.34,true
+1482,Laila Adel,57,3515.30$,Alexandria,IT,2022/01/21,4.68,true
+1316,dina mansour,32,3655.53,Giza,IT,2020-07-26,3.41,No
+1418,MOSTAFA FATHY,25,"$4,437.95",cairo,Marketing,07-07-2020,2.04,yes
+1378,AHMED ADEL,57,2356.08,,IT,2023.07.27,4.94,No
+1443,mostafa nabil,30,1094.53$,Alexandria,,N/A,3.8,no
+1476,MONA GAMAL,32,,Cairo,hr,2022-08-23,3.1,
+1265,LAILA MOSTAFA,26,3711.16$,,,2025-05-20,N/A,
+1014,TAREK KHALED,23,2177.58,GIZA,hr,2022.06.08,2.49,NO
+1283,  Omar Fathy  ,??,"$4,107.12",Cairo,HR,2023.06.26,1.28,maybe
+1293,Salma Saeed,35,2666.77$,,,2023.11.23,3.94,maybe
+1203,SALMA IBRAHIM,N/A,"4,229",Alexandria,Operations,2024/01/18,1.97,
+1452,  Mostafa Khaled  ,52,"2,052",   ,Finance,2021-03-05,1.21,YES
+1200,  Ali Tarek  ,29,3836.08$,Mansoura,Finance,2024.11.04,,
+1262,NOURHAN ALI,35,3876.42,Mansoura,Finance,2021-05-18,2.97,0
+1087,  Mona Adel  ,24,"$3,361.87",Cairo,,24-10-2024,4.96,maybe
+1297,Dina Tarek,44,"2,769",Giza,,01-01-2022,2.18,0
+1314,  Ahmed Ali  ,54,pending,,SALES,,,NO
+1093,dina hassan,58,3310.43,   ,SALES,2021.06.19,1.41,
+1079,  Ahmed Ibrahim  ,12,3666.75$,   ,SALES,2025/08/11,1.67,true
+1249,Laila Samir,55,"$3,057.16",cairo,SALES,2024.11.24,2.75,
+1493,DINA REDA,36,894.56$,alexandria,Sales,,1.07,
+1229,  Omar Mostafa  ,40,3150.58,Giza,hr,,2.08,Yes
+1147,karim zaki,36,2272.66,,SALES,2024-99-99,1.19,Yes
+1246,youssef nabil,32,"$3,393.95",GIZA,Finance,2023/11/02,3.9,FALSE
+1327,  Ahmed Khaled  ,57,1145.95$,GIZA,SALES,2025/12/22,3.7,0
+1430,MOSTAFA MOSTAFA,N/A,"$2,648.10",Tanta,Marketing,05-03-2019,4.93,no
+1169,ahmed mansour,29,1709.79,GIZA,Sales,09-07-2025,3.81,YES
+1376,  Hana Reda  ,48,"3,957",cairo,Sales,2020.08.12,,0
+1177,Mona Ali,50,, CAIRO ,Unknown,2020/11/14,2.66,YES
+1049,dina mansour,29,,GIZA,Sales,2025.06.02,4.46,1
+1300,,52,"4,223",Mansoura,,,8.0,true
+1415,MONA IBRAHIM,22,3948.54,Giza,,2019/06/03,3.47,Yes
+1431,Salma Mostafa,25,2930.77$,,,2025/01/11,3.51,
+1315,  Nourhan Saeed  ,47,"1,179",   ,HR,2021-04-05,2.28,no
+1395,MAHMOUD MANSOUR,38,910,cairo,Unknown,2023.02.12,3.87,no
+1458,SARA FATHY,38,1331.36,Alexandria,,2025.07.15,1.46,true
+1144,Mahmoud Tarek,25,"$2,012.72", CAIRO ,Unknown,32/13/2023,3.79,FALSE
+1360,Mahmoud Nabil,49,"$2,684.78",Tanta,hr,2020/01/09,2.36,Yes
+1004,Dina Mostafa,38,2888.33,   ,,25-01-2019,2.58,No
+1048,Hana Ibrahim,46,1552.98$,,SALES,2019-05-22,1.98,true
+1130,Ahmed Mostafa,22,"$1,593.22",cairo,,11-12-2023,4.58,No
+1387,  Karim Fathy  ,33,N/A,Tanta,,2022.03.21,4.85,
+1159,  Mona Saeed  ,12,871.60$,alexandria,Operations,23-08-2019,N/A,true
+1309,OMAR ZAKI,34,N/A,,Unknown,N/A,2.6,true
+1280,Youssef Reda,41,898.12$,,Finance,2019/01/22,4.34,
+1442,  Sara Adel  ,59,"$4,178.43",GIZA,,2020-07-18,4.61,maybe
+1215,Mostafa Ibrahim,50,3379.22$, CAIRO ,Operations,04-06-2021,4.05,1
+1068,tarek samir,24,5000000,,it,2021.06.18,-1.5,1
+1267,MAHMOUD SAEED,28,3664.67,Giza,Sales,2019/07/02,3.39,no
+1488,mona zaki,27,2308.29,GIZA,it,26-11-2020,1.54,FALSE
+1321,salma reda,39,"$1,655.42",Alexandria,hr,N/A,N/A,
+1396,SALMA SAMIR,29,4370.26$,cairo,Sales,2024.04.07,4.56,Yes
+1056,  Ahmed Mansour  ,30,"$3,543.08",alexandria,hr,2022-08-15,2.95,true
+1157,  Ali Ibrahim  ,26,1825.97$,cairo,,2023/08/02,2.34,false
+1433,LAILA FATHY,34,1104.58$,GIZA,it,2023-09-10,1.2,true
+1058,nourhan mansour,32,999999,Alex,Finance,,2.5,NO
+1024,Youssef Samir,32,"$1,218.72",Mansoura,,,4.92,TRUE
+1402,mahmoud gamal,23,"2,341",Alex,hr,2023-09-25,3.13,false
+1288,  Tarek Zaki  ,53,1787.52,Giza,,2025.05.15,2.67,0
+1238,HANA ZAKI,39,"3,523",GIZA,Unknown,01-01-2025,2.65,false
+1345,Youssef Mansour,49,"$2,201.77", CAIRO ,Sales,2020-01-11,1.18,true
+1384,  Mostafa Mostafa  ,54,"$2,420.82",Mansoura,Unknown,04-12-2024,1.33,NO
+1268,sara saeed,33,"3,575",Giza,IT,2022/09/20,1.49,true
+1201,SALMA SAEED,twenty,N/A,GIZA,Operations,11-02-2022,4.11,yes
+1406,hana reda,38,"$1,002.54", CAIRO ,it,16-09-2024,2.74,no
+1063,omar reda,48,2538.35$,Alexandria,IT,2025.07.03,4.59,Yes
+1225,hana samir,59,"4,210",,Operations,20-03-2022,2.07,Yes
+1287,  Mahmoud Ali  ,24,"1,422",alexandria,Finance,2024/01/20,2.06,FALSE
+1291,  Mostafa Reda  ,33,$624.40,,Unknown,07-08-2025,3.2,No
+1127,  Ali Adel  ,59,3689.17$,N/A,HR,14-06-2022,4.08,
+1174,Mostafa Reda,58,"$3,300.72",Alexandria,HR,2019/05/06,1.91,YES
+1292,ALI MANSOUR,37,3787.49,Tanta,hr,2023/12/05,2.33,no
+1069,youssef ibrahim,43,5000000,,Operations,2021.08.02,2.98,false
+1334,AHMED REDA,25,"$2,801.90",cairo,hr,08-09-2020,,NO
+1213,  Mostafa Saeed  ,44,"$3,816.67",Mansoura,IT,2022-07-13,3.19,NO
+1204,dina nabil,42,"$2,732.75",,HR,2023-08-12,,yes
+1447,  Sara Ibrahim  ,58,3625.87,Giza,IT,15-02-2023,4.27,false
+1133,  Laila Reda  ,37,3599.97,Mansoura,it,2021/01/04,1.28,NO
+1069,youssef ibrahim,43,5000000,,Operations,2021.08.02,2.98,false
+1138,Salma Reda,28,636.39,   ,Sales,2022.08.03,3.63,NO
+1264,  Mostafa Samir  ,28,"$3,180.50",alexandria,Finance,28-03-2024,4.3,1
+1140,  Mona Gamal  ,26,"4,486",,hr,2024-03-26,1.01,no
+1020,N/A,21,pending, CAIRO ,Marketing,,15.0,maybe
+1437,omar fathy,21,-1200,cairo,Operations,2023-09-01,1.56,no
+1217,Youssef Samir,45,4392.44$,GIZA,it,2025-11-06,1.5,
+1451,NOURHAN SAEED,34,3037.86$,,,2023.07.14,1.13,TRUE
+1425,  Hana Reda  ,45,899.50$,N/A,IT,2023/08/12,1.54,maybe
+1163,Laila Nabil,,648,Alexandria,Operations,09-03-2023,3.4,FALSE
+1061,  Omar Samir  ,26,,Cairo,Unknown,2022-02-21,4.84,yes
+1367,  Mahmoud Nabil  ,25,"$2,278.35",Alex,Marketing,2019-03-06,3.99,NO
+1073,YOUSSEF ZAKI,37,2339.42$,   ,Finance,17-05-2025,3.55,No
+1305,  Dina Tarek  ,40,"$2,606.40",Mansoura,SALES,2023-12-27,2.92,0
+1234,SARA TAREK,40,3742.79,Alexandria,,2020-07-25,1.31,No
+1439,ahmed tarek,48,2560.26,cairo,Finance,2021-02-07,1.05,
+1363,nourhan saeed,45,"$3,227.65",GIZA,Marketing,2022/07/09,1.82,no
+1156,  Sara Adel  ,51,1106.32,Mansoura,HR,2019/04/02,,YES
+1003,  Sara Mostafa  ,26,2814.03,cairo,,14-04-2020,1.35,no
+1064,  Karim Tarek  ,27,705.67$, CAIRO ,Finance,2025-08-22,1.71,yes
+1446,Dina Reda,,"2,752", CAIRO ,IT,2021-04-16,2.99,FALSE
+1206,laila samir,24,3455.28,cairo,IT,02-02-2023,4.42,
+1166,  Omar Fathy  ,41,2907.62, CAIRO ,hr,2022/12/04,4.88,0
+1090,  Youssef Gamal  ,25,"2,196",alexandria,it,2019.09.24,2.89,FALSE
+1221,Laila Khaled,27,"$4,247.66",Giza,HR,2022-08-28,2.15,FALSE
+1448,dina reda,51,"$1,643.36",GIZA,hr,2023-06-27,1.14,
+1154,Nourhan Tarek,38,"3,314",cairo,Marketing,2023/03/27,3.03,0
+1382,tarek tarek,24,"$1,120.04",   ,,2022/05/02,3.65,yes
+1427,karim ibrahim,,3437.16$,cairo,it,2023.10.10,4.93,maybe
+1400,  Nourhan Ali  ,25,628.83, CAIRO ,Sales,27-08-2022,1.97,No
+1413,  Tarek Saeed  ,50,"2,872",Alexandria,hr,07-06-2023,1.5,1
+1319,nourhan samir,26,2337.01,Giza,Unknown,2024.07.28,3.5,NO
+1205,ALI HASSAN,26,999999, CAIRO ,,2021.10.25,2.75,YES
+1023,hana nabil,29,$826.96,Cairo,it,2024-09-08,4.82,no
+1001,  Youssef Ali  ,45,"$2,986.23",   ,,12-03-2024,2.87,TRUE
+1216,AHMED GAMAL,30,N/A,N/A,Operations,2020-06-25,2.19,NO
+1269,Tarek Adel,21,"3,540",Mansoura,,2024.09.25,1.69,yes
+1391,Mona Zaki,43,1608.97,Giza,Operations,,3.72,1
+1059,  Ali Mansour  ,31,1041.63,Tanta,hr,22-01-2019,3.43,maybe
+1499,  Mostafa Tarek  ,37,822.69$,   ,,17-11-2023,4.3,
+1030,Salma Saeed,29,"4,305",Alexandria,HR,2023.05.03,3.69,true
+1486,  Nourhan Khaled  ,210,3639.98,   ,hr,2024/11/12,2.75,true
+1328,NOURHAN ZAKI,41,1097.52,Cairo,SALES,11-11-2025,4.75,Yes
+1009,Mona Saeed,26,2227.90,Cairo,HR,2025.11.22,3.81,yes
+1123,Tarek Reda,,"1,950",cairo,,2019.06.01,1.56,1
+1102,KARIM REDA,23,1890.47,Tanta,,2019.05.20,3.83,1
+1456,Mahmoud Adel,0,2029.55$,Tanta,Operations,28-08-2025,1.42,
+1207,Mostafa Mansour,37,"$2,803.83",,SALES,2023-10-04,3.21,maybe
+1042,AHMED MOSTAFA,37,"1,174",Cairo,,2022/08/05,2.39,
+1273,  Hana Hassan  ,32,"2,053",alexandria,,12-08-2025,4.87,NO
+1045,TAREK SAMIR,37,3744.18, CAIRO ,hr,2025/08/22,2.48,No
+1112,  Ali Adel  ,47,"2,676",Tanta,hr,2020.01.13,3.09,no
+1259,HANA ADEL,23,"1,247",GIZA,,2021.08.24,2.46,true
+1233,KARIM SAEED,24,1696.05$,N/A,SALES,2019-06-06,1.28,false
+1491,MONA FATHY,32,"3,733",Tanta,,2023/10/10,1.1,no
+1220,AHMED MOSTAFA,25,3964.30,N/A,HR,2021-11-10,2.24,no
+1470,Laila Samir,56,pending,   ,,2025/09/07,4.1,no
+1483,NOURHAN MOSTAFA,53,"$4,007.80",cairo,SALES,2021/01/05,2.42,
+1341,  Mostafa Mostafa  ,55,"1,259",Giza,Unknown,12-07-2024,4.35,TRUE
+1089,Omar Saeed,49,"$1,461.00",N/A,hr,2021/03/17,2.73,TRUE
+1231,  Ahmed Tarek  ,28,N/A,Cairo,Operations,2021-09-07,4.66,TRUE
+1379,Youssef Fathy,N/A,"4,052",Mansoura,,2022.06.28,4.91,Yes
+1490,Ali Mostafa,46,,Cairo,Unknown,2021/05/17,2.19,
+1109,,27,2083.64,Mansoura,IT,2019/03/12,N/A,No
+1028,  Tarek Tarek  ,31,3466.78,,Operations,2023.09.24,3.93,true
+1248,DINA SAEED,42,   ,Alexandria,Marketing,2022.10.05,2.73,yes
+1046,HANA MANSOUR,27,3893.32$,   ,it,2021.03.15,2.51,false
+1326,karim nabil,44,2197.72$,alexandria,Marketing,N/A,3.92,0
+1475,mahmoud ibrahim,56,"$1,056.55",   ,Sales,21-02-2021,4.88,No
+1461,MAHMOUD ALI,52,2285.25,Tanta,it,18-03-2025,4.97,Yes
+1312,SARA ZAKI,46,2420.24,Alexandria,HR,2019/03/16,2.6,maybe
+1324,MAHMOUD ZAKI,47,"2,213",Alexandria,,2024.09.02,3.4,No
+1202,salma tarek,45,2855.36$,,Sales,11-12-2022,4.79,1
+1282,hana adel,38,"$4,219.60",,Marketing,11-03-2025,1.31,YES
+1463,Salma Reda,36,1934.53,,Sales,2023.10.06,2.44,true
+1419,youssef reda,27,2728.11,Alexandria,,2022.08.03,2.34,no
+1428,YOUSSEF MANSOUR,999,"$4,485.28",Mansoura,Finance,2021-12-26,2.64,Yes
+1005,,28,3607.95,Tanta,Marketing,2022.07.09,1.38,no
+1295,MONA REDA,29,1011.81,Alexandria,Marketing,2023.06.26,1.32,false
+1108,  Tarek Gamal  ,58,"$3,203.61",cairo,it,13-03-2025,2.19,no
+1047,ahmed tarek,45,"2,915",Tanta,HR,2020/04/15,3.98,yes
+1022,Mona Samir,50,"3,086",,it,2024.03.17,2.76,no
+1230,ALI HASSAN,53,916,Giza,,04-03-2025,4.15,YES
+1249,Laila Samir,55,"$3,057.16",cairo,SALES,2024.11.24,2.75,
+1017,  Ahmed Nabil  ,39,"3,597",Cairo,,06-05-2023,4.81,
+1286,hana saeed,210,"$1,579.56",GIZA,,2023/10/20,1.16,YES
+1471,  Laila Fathy  ,55,2888.32,N/A,Sales,2019/10/20,2.01,NO
+1198,ahmed zaki,49,"4,358",Tanta,SALES,16-12-2025,1.53,0
+1222,salma ali,48,866.58$,Cairo,it,05-06-2021,N/A,no
+1374,  Dina Mostafa  ,150,2176.54,,it,2022-01-15,2.14,YES
+1260,mona nabil,51,898,GIZA,Marketing,2025.07.11,1.62,1
+1285,Karim Fathy,55,-1200,cairo,Sales,02-12-2025,3.63,
+1426,hana ali,32,1394.65,N/A,Operations,2024.03.14,1.67,0
+1168,Tarek Saeed,34,"1,695",Cairo,SALES,2019.08.11,8.0,no
+1176,MOSTAFA ADEL,twenty,626.17$,,Unknown,2024/05/08,3.32,1
+1333,  Hana Samir  ,59,3613.42,Alexandria,it,2022.09.15,3.68,NO
+1101,ali reda,45,971.52,,Operations,2020-03-05,4.09,No
+1137,ALI NABIL,0,"2,573",   ,SALES,24-01-2023,3.26,
+1436,Hana Mansour,35,1513.87$,Tanta,IT,24-02-2021,4.43,No
+1055,NOURHAN KHALED,999,"$3,449.14",Alexandria,IT,2025-11-04,2.25,TRUE
+1338,ahmed khaled,50,843.48$,alexandria,Finance,2020.12.16,3.18,
+1113,Hana Tarek,56,$939.45,Cairo,,,-1.5,no
+1037,ALI MANSOUR,38,2866.53,cairo,,2020-11-13,,1
+1007,SALMA SAEED,,"$2,583.43",Alex,Marketing,2025-11-04,N/A,YES
+1061,  Omar Samir  ,26,,Cairo,Unknown,2022-02-21,4.84,yes
+1306,MAHMOUD TAREK,31,4007.11$,Alexandria,HR,2020-05-15,3.69,1
+1164,Nourhan Hassan,42,1322.79$,,IT,2022.03.11,3.29,TRUE
+1296,  Mostafa Tarek  ,50,3570.54,,HR,2020/11/20,2.32,yes
+1455,  Salma Mostafa  ,??,3135.99$,Alexandria,,2020.02.28,4.56,TRUE
+1386,ali khaled,34,999999,Alexandria,hr,2022.07.25,N/A,Yes
+1358,  Salma Ali  ,22,2617.44,Mansoura,Marketing,01-10-2025,,FALSE
+1239,SARA HASSAN,21,2676.77,Cairo,Sales,2023/07/24,1.46,false
+1188,ALI SAEED,36,"$1,040.43",Tanta,,2022/02/02,2.18,0
+1256,Dina Saeed,58,906.38$,GIZA,,2024-04-08,1.34,true
+1181,  Salma Hassan  ,44,1385.12,GIZA,,22-04-2023,3.37,Yes
+1145,youssef khaled,46,3883.54,Alexandria,IT,2023/04/06,15.0,no
+1449,  Hana Ibrahim  ,28,3221.03$,N/A,Sales,2021.11.17,3.91,YES
+1026,Nourhan Nabil,44,"4,283",,hr,2020-03-28,3.18,TRUE
+1098,omar zaki,49,1393.96$,   ,IT,2025.10.24,3.94,
+1199,YOUSSEF FATHY,54,"2,298",Alex,Operations,2020-07-20,1.01,FALSE
+1281,omar mansour,35,2099.98,Alex,Finance,2024/05/22,3.13,false
+1485,  Hana Gamal  ,44,1361.90$,Tanta,Operations,2024/01/06,1.8,
+1432,Hana Ali,26,"2,359",cairo,Unknown,17-10-2022,2.0,
+1088,MONA GAMAL,32,,Cairo,SALES,26-11-2021,2.09,
+1257,DINA MANSOUR,47,1717.43$,Mansoura,HR,17-10-2023,3.48,maybe
+1110,hana hassan,41,"$2,624.42",   ,Sales,2019/12/05,1.98,true
+1322,tarek zaki,27,-1200,Mansoura,SALES,2023/12/01,4.37,No
+1408,Ali Samir,59,"1,628",,hr,11-10-2024,2.63,1
+1329,Ahmed Nabil,47,1419.42$,GIZA,HR,2020/04/27,3.98,NO
+1195,SARA MANSOUR,27,2224.37,Alexandria,it,2019/06/11,1.86,
+1348,  Karim Adel  ,36,"3,526",GIZA,IT,2020-06-13,3.7,false
+1489,NOURHAN ALI,40,"1,792",   ,SALES,2019/01/24,1.17,0
+1060,  Tarek Fathy  ,46,2152.86,Tanta,Unknown,2025/02/27,3.35,FALSE
+1043,MAHMOUD KHALED,12,999999,GIZA,hr,2021-03-27,3.41,YES
+1067,YOUSSEF ZAKI,42,"$1,045.53",GIZA,Unknown,2019-02-19,3.17,
+1272,mona samir,56,640,Cairo,Operations,2022.03.26,1.32,FALSE
+1412,HANA MANSOUR,45,1548.40,Giza,SALES,2021.06.21,3.06,
+1355,AHMED TAREK,27,4381.50,Alexandria,Marketing,02-05-2019,3.03,1
+1081,omar adel,55,"3,314", CAIRO ,HR,2023.09.09,1.37,NO
+1375,dina khaled,36,4206.10,Mansoura,Finance,2023-10-22,1.88,No
+1237,Karim Mostafa,26,"$1,757.47",Cairo,IT,2020/03/14,1.42,true
+1155,  Nourhan Nabil  ,57,"$2,999.66", CAIRO ,Operations,2024-07-16,4.94,TRUE
+1172,  Ahmed Ali  ,-5,3207.43,Tanta,it,2023/10/14,1.46,no
+1496,TAREK SAMIR,29,1693.77$,   ,SALES,,4.62,
+1279,Mostafa Saeed,50,4381.92,GIZA,it,invalid_date,,no
+1210,Ahmed Hassan,40,-1200,,Unknown,2023-10-01,3.72,NO
+1121,sara saeed,0,"$2,085.55",,Operations,2021/03/20,3.4,no
+1218,AHMED HASSAN,,"1,909",Alex,HR,16-12-2019,3.2,yes
+1148,  Tarek Nabil  ,47,"$4,109.35",GIZA,Unknown,2025/07/21,4.15,
+1274,  Omar Fathy  ,29,"$3,540.09", CAIRO ,HR,2021.10.27,2.85,NO
+1050,dina mostafa,22,2829.29$,,,04-06-2020,3.94,0
+1075,NOURHAN HASSAN,38,814.04$,cairo,Unknown,2019.08.03,1.31,TRUE
+1298,karim hassan,39,-1200,,Unknown,10-03-2022,3.41,Yes
+1012,  Mahmoud Samir  ,twenty,"$1,458.94", CAIRO ,HR,2025-04-09,3.07,No
+1252,,55,2217.78,Tanta,HR,2023/03/11,2.56,true
+1343,NOURHAN ADEL,34,876.57$,cairo,hr,2025-03-15,4.1,
+1185,ALI REDA,??,,alexandria,,2024.05.16,2.12,No
+1347,laila samir,58,4017.15$,Cairo,IT,18-04-2022,3.49,0
+1163,Laila Nabil,,648,Alexandria,Operations,09-03-2023,3.4,FALSE
+1197,,N/A,$989.48,N/A,Sales,2020.06.17,1.13,YES
+1186,DINA REDA,28,$950.27,Giza,HR,01-05-2019,4.01,TRUE
+1183,LAILA REDA,58,2794.58$,,Unknown,17-02-2021,2.82,0
+1308,  Tarek Samir  ,42,"1,482",Tanta,,2020-07-11,1.34,YES
+1122,LAILA GAMAL,57,2554.50,Tanta,SALES,2021/08/10,1.57,no
+1207,Mostafa Mansour,37,"$2,803.83",,SALES,2023-10-04,3.21,maybe
+1461,MAHMOUD ALI,52,2285.25,Tanta,it,18-03-2025,4.97,Yes
+1434,ALI HASSAN,55,928,,SALES,2019/03/03,1.7,TRUE
+1124,MONA KHALED,45,1074.87,cairo,hr,2022.12.12,3.38,maybe
+1091,Dina Ibrahim,12,3567.99$,,,invalid_date,1.74,maybe
+1209,TAREK SAEED,40,0, CAIRO ,IT,2020-01-18,3.26,FALSE
+1025,  Hana Fathy  ,56,2292.02$,Tanta,,20-02-2022,N/A,false
+1421,  Sara Nabil  ,59,   ,alexandria,,09-03-2022,1.65,true
+1353,mahmoud saeed,twenty,4245.70$,Cairo,Operations,21-12-2025,4.51,
+1467,MAHMOUD REDA,53,3189.65,Giza,Finance,2024-11-25,3.33,TRUE
+1356,dina saeed,23,1169.48,Mansoura,Marketing,11-02-2020,3.25,true
+1072,Hana Hassan,37,"3,349",Tanta,Operations,2021.02.05,2.09,Yes
+1243,  Mostafa Adel  ,49,$873.01,GIZA,Unknown,2022.11.28,N/A,FALSE
+1389,Ali Gamal,30,4144.58$,Tanta,Unknown,14-08-2025,,1
+1270,HANA MANSOUR,51,1524.04,Alex,Sales,2024/06/18,N/A,1
+1381,laila khaled,24,783,Mansoura,Marketing,2022-05-03,1.72,YES
+1106,LAILA NABIL,54,4416.66$,Tanta,it,2020.08.15,1.45,NO
+1146,Ahmed Mostafa,,"2,980",Mansoura,hr,2022.05.24,,0
+1077,  Ali Hassan  ,59,   ,N/A,IT,2023.12.25,4.94,false
+1078,  Mostafa Tarek  ,50,   ,N/A,Finance,2022-02-05,4.64,maybe
+1191,karim mostafa,51,"$1,121.93",,Operations,2025/09/17,3.86,1
+1481,AHMED ADEL,34,"$2,760.48",,hr,2023-01-22,3.31,TRUE
+1117,  Laila Fathy  ,56,,Alexandria,HR,2019-11-06,2.77,0
+1411,ali fathy,46,1088.48$,Cairo,Sales,16-08-2025,4.48,FALSE
+1224,sara samir,999,"1,340",Mansoura,IT,27-07-2022,2.93,Yes
+1082,Mahmoud Zaki,45,738.15$,GIZA,Operations,2021.02.24,2.04,TRUE
+1435,  Tarek Mansour  ,47,   ,cairo,,2020.05.13,2.56,true
+1352,  Mostafa Mansour  ,12,$680.96,,IT,2023-06-05,1.99,TRUE
+1364,  Tarek Saeed  ,24,"$4,332.83",   ,IT,2022/01/13,2.79,false
+1256,Dina Saeed,58,906.38$,GIZA,,2024-04-08,1.34,true
+1095,dina fathy,31,0,alexandria,Operations,2025.09.18,3.86,
+1162,LAILA IBRAHIM,23,"3,739",,Marketing,28-11-2019,3.54,true
+1479,,210,1507.16$,GIZA,SALES,,3.68,
+1179,mahmoud reda,52,2711.49,Mansoura,IT,21-06-2023,2.42,Yes
+1350,youssef fathy,32,"$1,075.33",Alexandria,Finance,,1.55,maybe

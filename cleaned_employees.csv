@@ -1,0 +1,501 @@
+emp_id,full_name,age,salary_usd,city,department,join_date,performance_score,is_active,salary_original,salary_status,join_date_status,performance_original,performance_status
+1393,Laila Ibrahim,20.0,1486.32,Giza,Sales,2019-03-12,4.09,Yes,1486.32$,Valid,Available,4.09,Valid
+1310,Hana Zaki,28.0,3448.0,Giza,Unknown,2022-09-12,2.35,Yes,"3,448",Valid,Available,2.35,Valid
+1033,Laila Zaki,59.0,4134.78,Unknown,HR,2020-12-26,-1.5,Maybe,4134.78$,Valid,Available,-1.5,Needs Investigation - Negative Value
+1100,Ali Hassan,53.0,,Unknown,Marketing,2024-02-23,2.97,Unknown,999999,Needs Investigation,Available,2.97,Valid
+1192,Karim Mostafa,26.0,3489.53,Unknown,Unknown,2021-03-09,3.29,Yes,3489.53,Valid,Available,3.29,Valid
+1423,Salma Khaled,52.0,1281.65,Tanta,Operations,2022-04-18,1.01,Yes,1281.65,Valid,Available,1.01,Valid
+1255,Nourhan Zaki,37.0,1262.0,Cairo,IT,2021-12-08,4.64,No,"1,262",Valid,Available,4.64,Valid
+1190,Ahmed Tarek,30.0,3037.0,Alexandria,IT,2022-04-21,3.25,Yes,"3,037",Valid,Available,3.25,Valid
+1429,Sara Fathy,42.0,2353.74,Unknown,Unknown,2020-09-15,3.87,Yes,2353.74$,Valid,Available,3.87,Valid
+1414,Unknown,53.0,1707.83,Giza,Unknown,2019-11-28,3.75,No,1707.83$,Valid,Available,3.75,Valid
+1097,Salma Saeed,39.0,1914.0,Unknown,Marketing,2021-12-18,1.91,No,"1,914",Valid,Available,1.91,Valid
+1208,Nourhan Fathy,28.0,1589.9,Mansoura,HR,2023-10-04,4.96,Yes,1589.90$,Valid,Available,4.96,Valid
+1371,Nourhan Tarek,46.0,743.0,Alexandria,Unknown,2024-10-06,1.25,Yes,743,Valid,Available,1.25,Valid
+1342,Mostafa Adel,37.0,3832.0,Cairo,HR,2021-04-14,4.69,Maybe,"3,832",Valid,Available,4.69,Valid
+1029,Karim Mostafa,57.0,3251.39,Mansoura,HR,2019-01-20,2.19,Yes,3251.39$,Valid,Available,2.19,Valid
+1083,Unknown,39.2780269058296,,Alexandria,IT,,3.37,No,999999,Needs Investigation,Unknown,3.37,Valid
+1135,Nourhan Gamal,45.0,1668.0,Alexandria,Unknown,2024-01-24,4.26,No,"1,668",Valid,Available,4.26,Valid
+1401,Omar Reda,33.0,3894.97,Alexandria,IT,2019-03-17,4.11,Yes,3894.97$,Valid,Available,4.11,Valid
+1450,Mostafa Gamal,49.0,902.19,Alexandria,HR,2020-06-23,2.87,No,$902.19,Valid,Available,2.87,Valid
+1349,Sara Tarek,39.2780269058296,747.02,Giza,IT,2024-06-26,2.59,Yes,747.02$,Valid,Available,2.59,Valid
+1184,Mostafa Reda,55.0,1026.0,Unknown,IT,2019-08-19,2.79,Unknown,"1,026",Valid,Available,2.79,Valid
+1008,Sara Fathy,26.0,1452.0,Unknown,Unknown,2025-12-25,2.09,No,"1,452",Valid,Available,2.09,Valid
+1076,Hana Tarek,39.2780269058296,3180.46,Cairo,IT,2020-12-02,4.96,No,3180.46,Valid,Available,4.96,Valid
+1372,Nourhan Nabil,59.0,2274.0,Unknown,Operations,2022-10-27,4.07,No,"2,274",Valid,Available,4.07,Valid
+1019,Sara Reda,46.0,3318.36,Alexandria,Marketing,2025-10-03,4.65,No,3318.36$,Valid,Available,4.65,Valid
+1335,Mahmoud Khaled,33.0,2223.42,Tanta,Unknown,2022-07-02,1.84,No,2223.42,Valid,Available,1.84,Valid
+1132,Ahmed Nabil,51.0,1963.84,Cairo,Marketing,2021-11-26,4.32,No,1963.84$,Valid,Available,4.32,Valid
+1465,Laila Adel,55.0,3138.79,Giza,HR,2025-06-11,3.84,No,3138.79$,Valid,Available,3.84,Valid
+1318,Youssef Reda,38.0,4119.0,Alexandria,Sales,2022-11-26,3.35,Yes,"4,119",Valid,Available,3.35,Valid
+1304,Karim Mansour,37.0,4181.75,Alexandria,Unknown,2021-11-01,2.43,Yes,"$4,181.75",Valid,Available,2.43,Valid
+1194,Ahmed Mostafa,39.2780269058296,1762.4,Alexandria,HR,2023-10-17,2.54,No,1762.40,Valid,Available,2.54,Valid
+1119,Mona Mostafa,56.0,3076.34,Mansoura,Marketing,2024-09-23,,Unknown,3076.34$,Valid,Available,,Missing or Invalid Format
+1474,Ahmed Zaki,37.0,2498.0,Cairo,Unknown,2024-11-17,1.88,No,"2,498",Valid,Available,1.88,Valid
+1403,Nourhan Samir,55.0,1901.73,Unknown,Marketing,2020-10-20,1.11,Unknown,1901.73$,Valid,Available,1.11,Valid
+1004,Dina Mostafa,38.0,2888.33,Unknown,Unknown,2019-01-25,2.58,No,2888.33,Valid,Available,2.58,Valid
+1160,Mostafa Samir,55.0,2192.0,Unknown,HR,2025-09-03,2.04,Yes,"2,192",Valid,Available,2.04,Valid
+1039,Youssef Reda,43.0,4284.59,Cairo,IT,2019-01-19,1.91,Yes,"$4,284.59",Valid,Available,1.91,Valid
+1444,Mostafa Ali,37.0,2009.8,Unknown,HR,2023-07-24,2.35,Yes,"$2,009.80",Valid,Available,2.35,Valid
+1370,Tarek Hassan,56.0,3740.0,Alexandria,Unknown,2024-06-18,1.55,Unknown,"3,740",Valid,Available,1.55,Valid
+1041,Unknown,34.0,1430.56,Unknown,IT,2020-02-15,8.0,Yes,"$1,430.56",Valid,Available,8.0,Statistical Outlier - Needs Review
+1150,Laila Tarek,54.0,2715.93,Alexandria,IT,2024-06-02,1.56,Yes,2715.93$,Valid,Available,1.56,Valid
+1336,Youssef Tarek,25.0,3297.46,Alexandria,Unknown,,3.92,No,"$3,297.46",Valid,Unknown,3.92,Valid
+1388,Youssef Ali,39.2780269058296,,Unknown,Finance,2025-03-04,,No,999999,Needs Investigation,Available,,Missing or Invalid Format
+1092,Dina Tarek,40.0,1382.05,Unknown,Sales,2023-02-24,2.82,No,1382.05,Valid,Available,2.82,Valid
+1015,Ali Hassan,22.0,3142.65,Alexandria,IT,,3.99,No,3142.65,Valid,Unknown,3.99,Valid
+1405,Laila Adel,49.0,3582.63,Alexandria,IT,2025-02-06,8.0,Yes,3582.63,Valid,Available,8.0,Statistical Outlier - Needs Review
+1173,Mona Samir,49.0,,Cairo,Operations,2021-11-01,1.17,Yes,,Missing or Invalid Format,Available,1.17,Valid
+1227,Laila Khaled,20.0,3252.0,Cairo,IT,2025-01-09,1.88,No,"3,252",Valid,Available,1.88,Valid
+1399,Salma Reda,57.0,1448.59,Alexandria,Unknown,2023-12-16,3.18,Yes,"$1,448.59",Valid,Available,3.18,Valid
+1139,Dina Tarek,33.0,2644.22,Tanta,Unknown,,,Yes,"$2,644.22",Valid,Unknown,,Missing or Invalid Format
+1383,Mahmoud Mostafa,59.0,,Cairo,Unknown,2025-07-02,3.65,Maybe,Pending,Missing or Invalid Format,Available,3.65,Valid
+1487,Ahmed Saeed,44.0,2977.79,Mansoura,Unknown,2024-03-11,1.36,No,2977.79,Valid,Available,1.36,Valid
+1497,Youssef Reda,41.0,3080.81,Unknown,HR,2020-05-18,,Yes,"$3,080.81",Valid,Available,,Missing or Invalid Format
+1115,Hana Ibrahim,30.0,2887.77,Cairo,HR,2019-07-21,2.25,Yes,2887.77$,Valid,Available,2.25,Valid
+1070,Hana Nabil,22.0,3478.33,Alexandria,HR,2023-05-11,4.66,No,3478.33$,Valid,Available,4.66,Valid
+1445,Sara Ibrahim,37.0,4143.0,Alexandria,IT,2022-10-10,2.22,No,"4,143",Valid,Available,2.22,Valid
+1494,Dina Reda,39.2780269058296,1944.0,Alexandria,HR,2023-02-27,1.68,Yes,"1,944",Valid,Available,1.68,Valid
+1263,Salma Tarek,38.0,,Unknown,Operations,2023-01-17,3.94,No,999999,Needs Investigation,Available,3.94,Valid
+1152,Dina Adel,39.2780269058296,1230.32,Unknown,Operations,2022-10-17,1.38,Yes,"$1,230.32",Valid,Available,1.38,Valid
+1359,Tarek Saeed,53.0,,Mansoura,IT,2022-08-09,1.65,Unknown,,Missing or Invalid Format,Available,1.65,Valid
+1339,Mahmoud Fathy,26.0,4285.59,Unknown,Operations,,3.04,Yes,4285.59,Valid,Unknown,3.04,Valid
+1182,Ali Reda,39.2780269058296,825.0,Alexandria,Operations,2022-06-17,4.92,No,825,Valid,Available,4.92,Valid
+1466,Karim Gamal,46.0,2387.0,Unknown,Marketing,2019-08-12,3.52,Yes,2387.00,Valid,Available,3.52,Valid
+1040,Sara Zaki,39.2780269058296,2457.22,Unknown,IT,2024-12-05,2.61,Maybe,2457.22$,Valid,Available,2.61,Valid
+1469,Dina Ali,47.0,2318.35,Unknown,IT,2024-02-20,,No,"$2,318.35",Valid,Available,,Missing or Invalid Format
+1462,Salma Mansour,54.0,3653.0,Giza,Unknown,2024-06-08,1.05,Yes,"3,653",Valid,Available,1.05,Valid
+1495,Omar Ibrahim,21.0,2292.16,Cairo,Operations,2020-06-09,15.0,No,2292.16$,Valid,Available,15.0,Statistical Outlier - Needs Review
+1422,Unknown,55.0,1114.05,Alexandria,IT,2021-11-05,3.52,No,1114.05$,Valid,Available,3.52,Valid
+1142,Dina Hassan,39.0,900.53,Giza,Unknown,2024-05-04,2.49,Unknown,$900.53,Valid,Available,2.49,Valid
+1424,Mostafa Samir,35.0,3044.34,Cairo,Unknown,2021-03-19,1.43,Unknown,3044.34,Valid,Available,1.43,Valid
+1299,Dina Adel,52.0,3300.0,Cairo,Finance,2020-05-22,1.49,Yes,"3,300",Valid,Available,1.49,Valid
+1021,Unknown,42.0,719.0,Tanta,Sales,2021-12-05,2.09,No,719,Valid,Available,2.09,Valid
+1484,Mostafa Khaled,55.0,1058.0,Unknown,Unknown,2019-05-25,4.23,No,"1,058",Valid,Available,4.23,Valid
+1013,Salma Ibrahim,51.0,1606.0,Tanta,Operations,2019-02-01,3.23,No,"1,606",Valid,Available,3.23,Valid
+1096,Mostafa Gamal,39.2780269058296,2930.16,Tanta,HR,,1.33,Yes,"$2,930.16",Valid,Unknown,1.33,Valid
+1307,Omar Ali,25.0,3304.35,Alexandria,Operations,2021-06-19,15.0,Unknown,3304.35,Valid,Available,15.0,Statistical Outlier - Needs Review
+1028,Tarek Tarek,31.0,3466.78,Unknown,Operations,2023-09-24,3.93,Yes,3466.78,Valid,Available,3.93,Valid
+1373,Mahmoud Tarek,43.0,,Alexandria,IT,2019-05-02,3.31,Yes,-500,Invalid Non-positive Value,Available,3.31,Valid
+1254,Mahmoud Tarek,43.0,3063.41,Mansoura,Unknown,2019-06-10,3.54,Yes,3063.41$,Valid,Available,3.54,Valid
+1129,Ahmed Zaki,46.0,,Alexandria,Unknown,2021-09-20,4.14,Unknown,-1200,Invalid Non-positive Value,Available,4.14,Valid
+1193,Ali Khaled,32.0,1052.49,Tanta,IT,2019-08-23,2.02,No,1052.49$,Valid,Available,2.02,Valid
+1357,Karim Fathy,50.0,2090.28,Cairo,Unknown,2025-10-19,3.35,Maybe,2090.28,Valid,Available,3.35,Valid
+1128,Dina Gamal,39.2780269058296,1134.73,Alexandria,IT,2020-02-13,1.26,Yes,1134.73$,Valid,Available,1.26,Valid
+1175,Salma Reda,31.0,2047.57,Alexandria,HR,2025-02-24,1.57,No,2047.57,Valid,Available,1.57,Valid
+1323,Sara Zaki,39.2780269058296,3254.0,Mansoura,Marketing,2025-05-11,2.53,Unknown,"3,254",Valid,Available,2.53,Valid
+1258,Dina Mansour,32.0,3924.93,Unknown,HR,2020-02-07,2.9,Yes,"$3,924.93",Valid,Available,2.9,Valid
+1017,Ahmed Nabil,39.0,3597.0,Cairo,Unknown,2023-05-06,4.81,Unknown,"3,597",Valid,Available,4.81,Valid
+1141,Unknown,40.0,4009.62,Unknown,HR,,3.24,Unknown,4009.62,Valid,Unknown,3.24,Valid
+1478,Unknown,33.0,1416.73,Unknown,IT,2021-02-16,,Yes,1416.73,Valid,Available,,Missing or Invalid Format
+1172,Ahmed Ali,39.2780269058296,3207.43,Tanta,IT,2023-10-14,1.46,No,3207.43,Valid,Available,1.46,Valid
+1250,Sara Mostafa,58.0,,Unknown,Unknown,2021-10-03,3.28,Unknown,999999,Needs Investigation,Available,3.28,Valid
+1034,Ahmed Khaled,45.0,1472.02,Tanta,Unknown,2023-05-16,4.68,Yes,"$1,472.02",Valid,Available,4.68,Valid
+1268,Sara Saeed,33.0,3575.0,Giza,IT,2022-09-20,1.49,Yes,"3,575",Valid,Available,1.49,Valid
+1214,Unknown,39.2780269058296,1382.18,Alexandria,Sales,2021-03-22,2.24,Yes,1382.18$,Valid,Available,2.24,Valid
+1453,Ahmed Gamal,42.0,,Alexandria,Unknown,2020-07-17,8.0,No,Pending,Missing or Invalid Format,Available,8.0,Statistical Outlier - Needs Review
+1187,Tarek Reda,22.0,,Cairo,HR,2024-11-03,-1.5,Unknown,-500,Invalid Non-positive Value,Available,-1.5,Needs Investigation - Negative Value
+1253,Karim Mostafa,48.0,1425.38,Alexandria,Unknown,2024-01-10,3.02,No,1425.38$,Valid,Available,3.02,Valid
+1052,Mostafa Nabil,31.0,2963.8,Unknown,IT,2022-12-18,4.96,Yes,2963.80$,Valid,Available,4.96,Valid
+1027,Ahmed Ali,49.0,,Unknown,HR,2025-01-26,3.73,Unknown,,Missing or Invalid Format,Available,3.73,Valid
+1397,Laila Reda,39.2780269058296,,Giza,Operations,2019-12-10,1.03,No,Pending,Missing or Invalid Format,Available,1.03,Valid
+1404,Sara Samir,39.2780269058296,1606.62,Unknown,Marketing,2023-11-06,3.48,Yes,1606.62,Valid,Available,3.48,Valid
+1390,Youssef Mostafa,26.0,3812.22,Cairo,HR,2021-09-08,2.43,Unknown,3812.22,Valid,Available,2.43,Valid
+1161,Mahmoud Tarek,39.2780269058296,3972.0,Unknown,HR,2025-11-20,,No,"3,972",Valid,Available,,Missing or Invalid Format
+1313,Tarek Khaled,58.0,2218.35,Alexandria,IT,2019-10-10,3.33,Yes,2218.35$,Valid,Available,3.33,Valid
+1369,Karim Adel,41.0,4382.29,Cairo,IT,2020-02-06,2.95,No,4382.29,Valid,Available,2.95,Valid
+1242,Dina Ibrahim,39.2780269058296,,Mansoura,Finance,2022-04-25,,Unknown,Pending,Missing or Invalid Format,Available,,Missing or Invalid Format
+1459,Mostafa Zaki,34.0,1069.88,Alexandria,HR,2020-11-16,,No,"$1,069.88",Valid,Available,,Missing or Invalid Format
+1066,Omar Saeed,38.0,3788.0,Unknown,Unknown,2021-07-23,2.38,Unknown,"3,788",Valid,Available,2.38,Valid
+1354,Dina Tarek,30.0,2344.0,Alexandria,Sales,2022-01-22,1.35,Yes,"2,344",Valid,Available,1.35,Valid
+1223,Ali Adel,43.0,2231.5,Unknown,Finance,2020-10-09,,Unknown,"$2,231.50",Valid,Available,,Missing or Invalid Format
+1241,Nourhan Mostafa,42.0,2491.87,Alexandria,Operations,2023-03-19,2.94,No,2491.87$,Valid,Available,2.94,Valid
+1228,Hana Samir,30.0,,Cairo,HR,2025-09-28,2.74,No,,Missing or Invalid Format,Available,2.74,Valid
+1212,Sara Adel,39.0,727.96,Mansoura,Unknown,,2.64,No,$727.96,Valid,Unknown,2.64,Valid
+1448,Dina Reda,51.0,1643.36,Giza,HR,2023-06-27,1.14,Unknown,"$1,643.36",Valid,Available,1.14,Valid
+1330,Hana Mostafa,43.0,4157.0,Cairo,Unknown,2019-10-18,2.14,Yes,"4,157",Valid,Available,2.14,Valid
+1000,Ali Reda,41.0,1208.38,Unknown,Finance,2021-06-21,4.75,Yes,1208.38$,Valid,Available,4.75,Valid
+1477,Ahmed Tarek,29.0,,Alexandria,Unknown,2025-03-10,,No,Pending,Missing or Invalid Format,Available,,Missing or Invalid Format
+1044,Unknown,42.0,,Alexandria,Operations,2024-02-17,2.29,No,,Missing or Invalid Format,Available,2.29,Valid
+1362,Omar Hassan,37.0,2280.0,Cairo,Unknown,2020-03-08,3.41,Unknown,"2,280",Valid,Available,3.41,Valid
+1460,Salma Saeed,29.0,2365.74,Cairo,Unknown,2023-06-28,1.78,No,"$2,365.74",Valid,Available,1.78,Valid
+1385,Salma Ali,24.0,1395.58,Alexandria,Sales,,2.61,Yes,1395.58$,Valid,Unknown,2.61,Valid
+1038,Mostafa Ali,45.0,3884.26,Cairo,IT,,,Yes,3884.26,Valid,Unknown,,Missing or Invalid Format
+1332,Tarek Hassan,39.0,1753.42,Cairo,Unknown,2020-12-08,2.74,Unknown,1753.42,Valid,Available,2.74,Valid
+1492,Tarek Samir,21.0,2726.0,Unknown,Finance,2019-09-22,4.43,No,"2,726",Valid,Available,4.43,Valid
+1054,Hana Ibrahim,59.0,4108.7,Alexandria,IT,2025-01-25,2.54,Unknown,4108.70,Valid,Available,2.54,Valid
+1261,Dina Mostafa,20.0,920.86,Tanta,Operations,2023-08-02,2.39,Yes,920.86$,Valid,Available,2.39,Valid
+1302,Hana Mansour,44.0,4177.0,Alexandria,Finance,2023-04-22,4.98,No,"4,177",Valid,Available,4.98,Valid
+1002,Youssef Ibrahim,39.2780269058296,3752.75,Tanta,Sales,2022-12-07,1.14,Unknown,3752.75,Valid,Available,1.14,Valid
+1303,Ahmed Saeed,58.0,604.34,Unknown,Sales,2021-07-14,4.61,No,604.34$,Valid,Available,4.61,Valid
+1325,Dina Saeed,40.0,3710.3,Tanta,Marketing,2025-12-15,2.4,No,"$3,710.30",Valid,Available,2.4,Valid
+1085,Karim Nabil,51.0,1102.59,Alexandria,Marketing,2022-02-14,1.03,Unknown,1102.59$,Valid,Available,1.03,Valid
+1407,Nourhan Saeed,47.0,2334.87,Alexandria,Unknown,2025-12-02,3.84,Maybe,2334.87$,Valid,Available,3.84,Valid
+1245,Hana Adel,39.2780269058296,3494.79,Unknown,Operations,2024-10-17,3.39,No,3494.79$,Valid,Available,3.39,Valid
+1094,Laila Samir,30.0,4270.83,Cairo,IT,2023-01-13,2.29,Yes,4270.83,Valid,Available,2.29,Valid
+1178,Unknown,50.0,,Unknown,Sales,2023-03-23,4.31,Yes,-1200,Invalid Non-positive Value,Available,4.31,Valid
+1277,Unknown,48.0,2640.0,Cairo,Finance,2019-04-17,4.2,Yes,"2,640",Valid,Available,4.2,Valid
+1380,Hana Saeed,31.0,1674.71,Giza,Finance,2023-03-10,3.95,Yes,1674.71,Valid,Available,3.95,Valid
+1346,Sara Mansour,45.0,4191.0,Cairo,Operations,2019-05-10,15.0,Yes,"4,191",Valid,Available,15.0,Statistical Outlier - Needs Review
+1441,Omar Zaki,39.2780269058296,,Unknown,Sales,2023-08-08,3.08,Yes,,Missing or Invalid Format,Available,3.08,Valid
+1133,Laila Reda,37.0,3599.97,Mansoura,IT,2021-01-04,1.28,No,3599.97,Valid,Available,1.28,Valid
+1276,Ali Ali,35.0,1134.65,Unknown,Operations,2019-10-05,2.38,Maybe,1134.65$,Valid,Available,2.38,Valid
+1134,Dina Reda,56.0,4421.88,Unknown,Sales,2022-02-11,4.71,No,"$4,421.88",Valid,Available,4.71,Valid
+1498,Ahmed Reda,40.0,4261.0,Unknown,IT,2023-10-22,2.27,Maybe,"4,261",Valid,Available,2.27,Valid
+1392,Hana Gamal,47.0,2355.0,Cairo,IT,2020-05-22,4.53,No,"2,355",Valid,Available,4.53,Valid
+1438,Mona Zaki,23.0,3686.0,Unknown,Sales,2023-09-21,3.27,Yes,"3,686",Valid,Available,3.27,Valid
+1189,Omar Mostafa,47.0,,Giza,IT,2024-05-13,2.66,No,,Missing or Invalid Format,Available,2.66,Valid
+1151,Sara Fathy,59.0,843.0,Alexandria,Unknown,2021-03-17,4.49,No,843,Valid,Available,4.49,Valid
+1231,Ahmed Tarek,28.0,,Cairo,Operations,2021-09-07,4.66,Yes,,Missing or Invalid Format,Available,4.66,Valid
+1317,Youssef Hassan,50.0,2476.98,Unknown,Sales,2025-09-22,,Yes,2476.98,Valid,Available,,Missing or Invalid Format
+1010,Hana Adel,22.0,1178.0,Cairo,Unknown,2020-12-22,4.63,Yes,"1,178",Valid,Available,4.63,Valid
+1289,Nourhan Reda,50.0,,Mansoura,HR,2020-10-03,,Yes,-500,Invalid Non-positive Value,Available,,Missing or Invalid Format
+1032,Ali Mostafa,47.0,917.26,Alexandria,HR,2023-01-22,4.63,Unknown,917.26,Valid,Available,4.63,Valid
+1247,Ahmed Fathy,46.0,4338.14,Unknown,Sales,2021-06-03,3.11,No,4338.14,Valid,Available,3.11,Valid
+1420,Hana Khaled,12.0,,Unknown,HR,2022-04-04,1.66,No,0,Invalid Non-positive Value,Available,1.66,Valid
+1086,Ahmed Ibrahim,39.2780269058296,2705.94,Alexandria,HR,2020-09-02,1.72,Yes,2705.94$,Valid,Available,1.72,Valid
+1331,Mahmoud Mansour,55.0,,Cairo,IT,2023-03-01,2.98,Unknown,,Missing or Invalid Format,Available,2.98,Valid
+1464,Dina Mostafa,23.0,3998.81,Cairo,Operations,2024-04-07,3.98,No,3998.81,Valid,Available,3.98,Valid
+1103,Tarek Gamal,32.0,3892.0,Giza,Unknown,2024-12-27,,Yes,"3,892",Valid,Available,,Missing or Invalid Format
+1426,Hana Ali,32.0,1394.65,Unknown,Operations,2024-03-14,1.67,No,1394.65,Valid,Available,1.67,Valid
+1410,Hana Nabil,58.0,3100.0,Alexandria,Sales,2025-06-16,3.65,No,"3,100",Valid,Available,3.65,Valid
+1006,Nourhan Nabil,42.0,2441.64,Unknown,HR,2020-07-14,,Maybe,2441.64,Valid,Available,,Missing or Invalid Format
+1018,Youssef Reda,41.0,1647.05,Cairo,Operations,2024-10-03,,Maybe,1647.05$,Valid,Available,,Missing or Invalid Format
+1454,Dina Samir,12.0,3320.0,Alexandria,IT,2025-11-22,4.68,No,"3,320",Valid,Available,4.68,Valid
+1294,Laila Hassan,50.0,3318.94,Unknown,Sales,2024-04-20,1.92,Yes,3318.94,Valid,Available,1.92,Valid
+1196,Ali Hassan,27.0,,Unknown,Sales,2023-12-08,4.56,No,0,Invalid Non-positive Value,Available,4.56,Valid
+1278,Youssef Tarek,39.2780269058296,1482.47,Cairo,IT,2021-11-28,8.0,Unknown,1482.47$,Valid,Available,8.0,Statistical Outlier - Needs Review
+1475,Mahmoud Ibrahim,56.0,1056.55,Unknown,Sales,2021-02-21,4.88,No,"$1,056.55",Valid,Available,4.88,Valid
+1125,Sara Saeed,52.0,3016.0,Giza,HR,2023-03-02,2.94,Yes,"3,016",Valid,Available,2.94,Valid
+1337,Karim Samir,38.0,1821.74,Cairo,Sales,2021-08-09,2.29,Yes,1821.74,Valid,Available,2.29,Valid
+1071,Omar Samir,44.0,3457.03,Tanta,HR,2021-03-20,4.82,No,3457.03,Valid,Available,4.82,Valid
+1107,Ahmed Ali,34.0,3139.81,Unknown,Unknown,2024-09-01,4.01,Yes,"$3,139.81",Valid,Available,4.01,Valid
+1105,Sara Saeed,43.0,1145.0,Unknown,HR,2020-12-23,1.38,No,"1,145",Valid,Available,1.38,Valid
+1417,Nourhan Samir,46.0,657.12,Cairo,Finance,2021-01-19,3.3,Yes,$657.12,Valid,Available,3.3,Valid
+1457,Laila Adel,45.0,4154.23,Unknown,Unknown,2021-12-11,4.58,Unknown,4154.23$,Valid,Available,4.58,Valid
+1143,Karim Ali,48.0,4494.0,Alexandria,IT,2022-04-16,8.0,Maybe,"4,494",Valid,Available,8.0,Statistical Outlier - Needs Review
+1136,Salma Ibrahim,33.0,4415.75,Giza,Marketing,2021-06-22,3.16,Unknown,"$4,415.75",Valid,Available,3.16,Valid
+1340,Salma Khaled,34.0,928.6,Giza,Marketing,2021-04-16,4.21,Unknown,$928.60,Valid,Available,4.21,Valid
+1165,Mona Nabil,29.0,3209.88,Cairo,Finance,2023-07-15,2.74,Maybe,3209.88,Valid,Available,2.74,Valid
+1167,Sara Gamal,28.0,876.64,Cairo,IT,,,No,876.64,Valid,Unknown,,Missing or Invalid Format
+1284,Nourhan Gamal,24.0,1255.99,Cairo,HR,2025-11-09,4.54,No,1255.99,Valid,Available,4.54,Valid
+1065,Nourhan Hassan,34.0,3747.0,Alexandria,HR,2023-07-16,,Yes,"3,747",Valid,Available,,Missing or Invalid Format
+1351,Laila Reda,55.0,2310.73,Alexandria,HR,2020-01-16,2.19,Unknown,2310.73$,Valid,Available,2.19,Valid
+1170,Mostafa Mansour,39.0,4139.68,Unknown,Unknown,2019-10-07,1.01,No,4139.68,Valid,Available,1.01,Valid
+1099,Nourhan Hassan,56.0,,Alexandria,IT,2022-06-07,2.14,Unknown,,Missing or Invalid Format,Available,2.14,Valid
+1171,Unknown,43.0,,Cairo,IT,2024-01-04,15.0,No,Pending,Missing or Invalid Format,Available,15.0,Statistical Outlier - Needs Review
+1365,Mona Mostafa,39.2780269058296,3872.0,Cairo,HR,2024-03-23,4.42,Unknown,"3,872",Valid,Available,4.42,Valid
+1062,Laila Zaki,27.0,861.6,Cairo,Unknown,2024-01-13,3.26,Yes,861.60$,Valid,Available,3.26,Valid
+1057,Sara Gamal,56.0,1582.02,Alexandria,Unknown,2024-06-08,4.79,No,1582.02,Valid,Available,4.79,Valid
+1219,Mostafa Adel,24.0,698.0,Cairo,Finance,2019-02-23,3.0,Yes,698,Valid,Available,3.0,Valid
+1251,Omar Adel,31.0,,Alexandria,HR,,3.82,Yes,Pending,Missing or Invalid Format,Unknown,3.82,Valid
+1416,Sara Tarek,39.2780269058296,4306.0,Cairo,IT,2019-05-20,1.67,Unknown,"4,306",Valid,Available,1.67,Valid
+1468,Mahmoud Samir,45.0,4079.03,Alexandria,HR,2025-05-23,3.59,Yes,4079.03$,Valid,Available,3.59,Valid
+1080,Nourhan Adel,30.0,,Tanta,Operations,2021-08-06,,No,,Missing or Invalid Format,Available,,Missing or Invalid Format
+1472,Salma Samir,43.0,,Unknown,Sales,2021-04-19,3.16,No,0,Invalid Non-positive Value,Available,3.16,Valid
+1320,Unknown,39.2780269058296,2641.27,Unknown,Marketing,2025-11-15,1.81,Maybe,"$2,641.27",Valid,Available,1.81,Valid
+1120,Salma Khaled,20.0,2705.83,Unknown,Sales,2024-02-08,3.43,No,2705.83,Valid,Available,3.43,Valid
+1153,Ahmed Fathy,59.0,3806.2,Unknown,HR,2021-08-12,-1.5,Yes,"$3,806.20",Valid,Available,-1.5,Needs Investigation - Negative Value
+1368,Nourhan Fathy,34.0,3315.15,Unknown,Marketing,2019-10-26,2.21,Yes,"$3,315.15",Valid,Available,2.21,Valid
+1240,Karim Fathy,21.0,,Unknown,Operations,2021-05-11,4.53,Yes,,Missing or Invalid Format,Available,4.53,Valid
+1131,Ahmed Zaki,39.0,,Cairo,Marketing,2023-08-25,1.29,No,999999,Needs Investigation,Available,1.29,Valid
+1377,Mostafa Nabil,30.0,1659.05,Cairo,Unknown,2025-08-28,3.5,Yes,"$1,659.05",Valid,Available,3.5,Valid
+1235,Karim Mansour,25.0,1982.26,Tanta,Marketing,2019-05-09,3.01,Yes,"$1,982.26",Valid,Available,3.01,Valid
+1036,Youssef Mostafa,46.0,1495.0,Unknown,Sales,2021-06-17,4.26,No,"1,495",Valid,Available,4.26,Valid
+1480,Sara Khaled,57.0,2624.18,Mansoura,IT,2021-06-18,2.34,Unknown,2624.18,Valid,Available,2.34,Valid
+1114,Youssef Samir,29.0,1281.62,Unknown,Unknown,2019-10-27,3.93,Yes,1281.62,Valid,Available,3.93,Valid
+1361,Nourhan Mostafa,29.0,2547.0,Alexandria,Marketing,2022-10-25,4.85,Yes,"2,547",Valid,Available,4.85,Valid
+1116,Mahmoud Fathy,45.0,1132.12,Cairo,HR,2023-07-09,,Yes,1132.12,Valid,Available,,Missing or Invalid Format
+1149,Hana Nabil,43.0,2804.79,Cairo,Operations,2022-09-09,1.9,No,2804.79$,Valid,Available,1.9,Valid
+1104,Youssef Adel,39.2780269058296,4242.11,Cairo,IT,2022-10-20,3.74,Unknown,4242.11,Valid,Available,3.74,Valid
+1301,Sara Ali,44.0,3070.31,Unknown,IT,,1.66,No,3070.31,Valid,Unknown,1.66,Valid
+1074,Tarek Zaki,46.0,,Giza,IT,2023-06-26,,No,,Missing or Invalid Format,Available,,Missing or Invalid Format
+1016,Ahmed Ali,12.0,1576.8,Alexandria,Sales,2024-08-27,3.01,No,"$1,576.80",Valid,Available,3.01,Valid
+1126,Nourhan Reda,29.0,1073.4,Unknown,HR,2022-01-04,4.26,No,"$1,073.40",Valid,Available,4.26,Valid
+1118,Youssef Zaki,28.0,3138.42,Unknown,Unknown,2024-02-23,3.23,Yes,"$3,138.42",Valid,Available,3.23,Valid
+1053,Omar Ali,49.0,,Alexandria,Unknown,2023-05-05,3.09,Yes,-500,Invalid Non-positive Value,Available,3.09,Valid
+1440,Mona Reda,39.2780269058296,,Tanta,Sales,2021-01-01,1.85,No,-500,Invalid Non-positive Value,Available,1.85,Valid
+1035,Mona Ibrahim,34.0,4483.74,Alexandria,HR,2019-11-12,4.56,No,"$4,483.74",Valid,Available,4.56,Valid
+1211,Youssef Gamal,55.0,3874.67,Unknown,Marketing,2025-10-08,4.12,No,3874.67,Valid,Available,4.12,Valid
+1111,Karim Samir,41.0,629.5,Alexandria,Unknown,2022-11-19,2.92,Yes,629.50$,Valid,Available,2.92,Valid
+1398,Sara Hassan,37.0,3257.0,Cairo,Unknown,2025-07-02,4.95,Yes,3257.00$,Valid,Available,4.95,Valid
+1394,Unknown,29.0,2488.27,Cairo,Sales,2023-12-20,4.0,No,2488.27,Valid,Available,4.0,Valid
+1051,Hana Mansour,39.2780269058296,2476.45,Cairo,IT,2020-05-23,2.29,Yes,2476.45$,Valid,Available,2.29,Valid
+1271,Ahmed Khaled,41.0,3204.68,Giza,Unknown,2024-03-24,3.48,Yes,3204.68$,Valid,Available,3.48,Valid
+1344,Dina Adel,54.0,1993.05,Unknown,IT,2025-07-25,,Yes,1993.05,Valid,Available,,Missing or Invalid Format
+1266,Mona Tarek,33.0,2941.1,Alexandria,HR,2024-04-01,1.38,No,2941.10,Valid,Available,1.38,Valid
+1311,Dina Nabil,33.0,3338.22,Alexandria,Sales,2019-07-14,4.74,No,3338.22,Valid,Available,4.74,Valid
+1084,Nourhan Hassan,53.0,3710.0,Unknown,IT,2019-11-13,1.42,No,"3,710",Valid,Available,1.42,Valid
+1244,Dina Gamal,29.0,,Cairo,Finance,2019-04-08,4.13,Unknown,Pending,Missing or Invalid Format,Available,4.13,Valid
+1409,Mahmoud Adel,21.0,2703.0,Giza,IT,2024-04-03,4.31,No,"2,703",Valid,Available,4.31,Valid
+1180,Omar Fathy,41.0,2775.06,Cairo,Unknown,2023-03-13,1.83,Unknown,2775.06$,Valid,Available,1.83,Valid
+1226,Laila Reda,53.0,2875.87,Alexandria,Unknown,2023-04-01,8.0,Yes,2875.87$,Valid,Available,8.0,Statistical Outlier - Needs Review
+1236,Youssef Fathy,43.0,2216.61,Alexandria,Operations,2023-07-13,1.92,No,2216.61$,Valid,Available,1.92,Valid
+1232,Nourhan Gamal,58.0,2326.0,Unknown,Sales,2020-02-22,1.09,Yes,"2,326",Valid,Available,1.09,Valid
+1290,Karim Ali,22.0,2236.55,Unknown,Unknown,2021-02-03,4.79,No,"$2,236.55",Valid,Available,4.79,Valid
+1031,Tarek Tarek,59.0,817.9,Giza,Unknown,2025-12-09,4.47,Yes,817.90$,Valid,Available,4.47,Valid
+1158,Salma Mostafa,39.2780269058296,4130.9,Cairo,Unknown,2025-06-17,4.37,No,4130.90$,Valid,Available,4.37,Valid
+1275,Hana Reda,40.0,1751.0,Giza,IT,2020-03-26,4.32,Yes,"1,751",Valid,Available,4.32,Valid
+1011,Youssef Zaki,52.0,915.0,Unknown,IT,2023-04-02,4.27,Yes,915,Valid,Available,4.27,Valid
+1473,Ahmed Reda,54.0,,Cairo,Sales,2024-08-07,2.62,Yes,,Missing or Invalid Format,Available,2.62,Valid
+1366,Sara Zaki,33.0,1066.0,Alexandria,Unknown,2023-03-08,3.34,Yes,"1,066",Valid,Available,3.34,Valid
+1482,Laila Adel,57.0,3515.3,Alexandria,IT,2022-01-21,4.68,Yes,3515.30$,Valid,Available,4.68,Valid
+1316,Dina Mansour,32.0,3655.53,Giza,IT,2020-07-26,3.41,No,3655.53,Valid,Available,3.41,Valid
+1418,Mostafa Fathy,25.0,4437.95,Cairo,Marketing,2020-07-07,2.04,Yes,"$4,437.95",Valid,Available,2.04,Valid
+1378,Ahmed Adel,57.0,2356.08,Unknown,IT,2023-07-27,4.94,No,2356.08,Valid,Available,4.94,Valid
+1443,Mostafa Nabil,30.0,1094.53,Alexandria,Unknown,,3.8,No,1094.53$,Valid,Unknown,3.8,Valid
+1476,Mona Gamal,32.0,,Cairo,HR,2022-08-23,3.1,Unknown,,Missing or Invalid Format,Available,3.1,Valid
+1265,Laila Mostafa,26.0,3711.16,Unknown,Unknown,2025-05-20,,Unknown,3711.16$,Valid,Available,,Missing or Invalid Format
+1014,Tarek Khaled,23.0,2177.58,Giza,HR,2022-06-08,2.49,No,2177.58,Valid,Available,2.49,Valid
+1283,Omar Fathy,39.2780269058296,4107.12,Cairo,HR,2023-06-26,1.28,Maybe,"$4,107.12",Valid,Available,1.28,Valid
+1293,Salma Saeed,35.0,2666.77,Unknown,Unknown,2023-11-23,3.94,Maybe,2666.77$,Valid,Available,3.94,Valid
+1203,Salma Ibrahim,39.2780269058296,4229.0,Alexandria,Operations,2024-01-18,1.97,Unknown,"4,229",Valid,Available,1.97,Valid
+1452,Mostafa Khaled,52.0,2052.0,Unknown,Finance,2021-03-05,1.21,Yes,"2,052",Valid,Available,1.21,Valid
+1200,Ali Tarek,29.0,3836.08,Mansoura,Finance,2024-11-04,,Unknown,3836.08$,Valid,Available,,Missing or Invalid Format
+1262,Nourhan Ali,35.0,3876.42,Mansoura,Finance,2021-05-18,2.97,No,3876.42,Valid,Available,2.97,Valid
+1087,Mona Adel,24.0,3361.87,Cairo,Unknown,2024-10-24,4.96,Maybe,"$3,361.87",Valid,Available,4.96,Valid
+1297,Dina Tarek,44.0,2769.0,Giza,Unknown,2022-01-01,2.18,No,"2,769",Valid,Available,2.18,Valid
+1314,Ahmed Ali,54.0,,Unknown,Sales,,,No,Pending,Missing or Invalid Format,Unknown,,Missing or Invalid Format
+1093,Dina Hassan,58.0,3310.43,Unknown,Sales,2021-06-19,1.41,Unknown,3310.43,Valid,Available,1.41,Valid
+1079,Ahmed Ibrahim,12.0,3666.75,Unknown,Sales,2025-08-11,1.67,Yes,3666.75$,Valid,Available,1.67,Valid
+1249,Laila Samir,55.0,3057.16,Cairo,Sales,2024-11-24,2.75,Unknown,"$3,057.16",Valid,Available,2.75,Valid
+1493,Dina Reda,36.0,894.56,Alexandria,Sales,,1.07,Unknown,894.56$,Valid,Unknown,1.07,Valid
+1229,Omar Mostafa,40.0,3150.58,Giza,HR,,2.08,Yes,3150.58,Valid,Unknown,2.08,Valid
+1147,Karim Zaki,36.0,2272.66,Unknown,Sales,,1.19,Yes,2272.66,Valid,Unknown,1.19,Valid
+1246,Youssef Nabil,32.0,3393.95,Giza,Finance,2023-11-02,3.9,No,"$3,393.95",Valid,Available,3.9,Valid
+1327,Ahmed Khaled,57.0,1145.95,Giza,Sales,2025-12-22,3.7,No,1145.95$,Valid,Available,3.7,Valid
+1430,Mostafa Mostafa,39.2780269058296,2648.1,Tanta,Marketing,2019-03-05,4.93,No,"$2,648.10",Valid,Available,4.93,Valid
+1169,Ahmed Mansour,29.0,1709.79,Giza,Sales,2025-07-09,3.81,Yes,1709.79,Valid,Available,3.81,Valid
+1376,Hana Reda,48.0,3957.0,Cairo,Sales,2020-08-12,,No,"3,957",Valid,Available,,Missing or Invalid Format
+1177,Mona Ali,50.0,,Cairo,Unknown,2020-11-14,2.66,Yes,,Missing or Invalid Format,Available,2.66,Valid
+1049,Dina Mansour,29.0,,Giza,Sales,2025-06-02,4.46,Yes,,Missing or Invalid Format,Available,4.46,Valid
+1300,Unknown,52.0,4223.0,Mansoura,Unknown,,8.0,Yes,"4,223",Valid,Unknown,8.0,Statistical Outlier - Needs Review
+1415,Mona Ibrahim,22.0,3948.54,Giza,Unknown,2019-06-03,3.47,Yes,3948.54,Valid,Available,3.47,Valid
+1431,Salma Mostafa,25.0,2930.77,Unknown,Unknown,2025-01-11,3.51,Unknown,2930.77$,Valid,Available,3.51,Valid
+1315,Nourhan Saeed,47.0,1179.0,Unknown,HR,2021-04-05,2.28,No,"1,179",Valid,Available,2.28,Valid
+1395,Mahmoud Mansour,38.0,910.0,Cairo,Unknown,2023-02-12,3.87,No,910,Valid,Available,3.87,Valid
+1458,Sara Fathy,38.0,1331.36,Alexandria,Unknown,2025-07-15,1.46,Yes,1331.36,Valid,Available,1.46,Valid
+1144,Mahmoud Tarek,25.0,2012.72,Cairo,Unknown,,3.79,No,"$2,012.72",Valid,Unknown,3.79,Valid
+1360,Mahmoud Nabil,49.0,2684.78,Tanta,HR,2020-01-09,2.36,Yes,"$2,684.78",Valid,Available,2.36,Valid
+1048,Hana Ibrahim,46.0,1552.98,Unknown,Sales,2019-05-22,1.98,Yes,1552.98$,Valid,Available,1.98,Valid
+1130,Ahmed Mostafa,22.0,1593.22,Cairo,Unknown,2023-12-11,4.58,No,"$1,593.22",Valid,Available,4.58,Valid
+1387,Karim Fathy,33.0,,Tanta,Unknown,2022-03-21,4.85,Unknown,,Missing or Invalid Format,Available,4.85,Valid
+1159,Mona Saeed,12.0,871.6,Alexandria,Operations,2019-08-23,,Yes,871.60$,Valid,Available,,Missing or Invalid Format
+1309,Omar Zaki,34.0,,Unknown,Unknown,,2.6,Yes,,Missing or Invalid Format,Unknown,2.6,Valid
+1280,Youssef Reda,41.0,898.12,Unknown,Finance,2019-01-22,4.34,Unknown,898.12$,Valid,Available,4.34,Valid
+1442,Sara Adel,59.0,4178.43,Giza,Unknown,2020-07-18,4.61,Maybe,"$4,178.43",Valid,Available,4.61,Valid
+1215,Mostafa Ibrahim,50.0,3379.22,Cairo,Operations,2021-06-04,4.05,Yes,3379.22$,Valid,Available,4.05,Valid
+1068,Tarek Samir,24.0,,Unknown,IT,2021-06-18,-1.5,Yes,5000000,Needs Investigation,Available,-1.5,Needs Investigation - Negative Value
+1267,Mahmoud Saeed,28.0,3664.67,Giza,Sales,2019-07-02,3.39,No,3664.67,Valid,Available,3.39,Valid
+1488,Mona Zaki,27.0,2308.29,Giza,IT,2020-11-26,1.54,No,2308.29,Valid,Available,1.54,Valid
+1321,Salma Reda,39.0,1655.42,Alexandria,HR,,,Unknown,"$1,655.42",Valid,Unknown,,Missing or Invalid Format
+1396,Salma Samir,29.0,4370.26,Cairo,Sales,2024-04-07,4.56,Yes,4370.26$,Valid,Available,4.56,Valid
+1056,Ahmed Mansour,30.0,3543.08,Alexandria,HR,2022-08-15,2.95,Yes,"$3,543.08",Valid,Available,2.95,Valid
+1157,Ali Ibrahim,26.0,1825.97,Cairo,Unknown,2023-08-02,2.34,No,1825.97$,Valid,Available,2.34,Valid
+1433,Laila Fathy,34.0,1104.58,Giza,IT,2023-09-10,1.2,Yes,1104.58$,Valid,Available,1.2,Valid
+1058,Nourhan Mansour,32.0,,Alexandria,Finance,,2.5,No,999999,Needs Investigation,Unknown,2.5,Valid
+1024,Youssef Samir,32.0,1218.72,Mansoura,Unknown,,4.92,Yes,"$1,218.72",Valid,Unknown,4.92,Valid
+1402,Mahmoud Gamal,23.0,2341.0,Alexandria,HR,2023-09-25,3.13,No,"2,341",Valid,Available,3.13,Valid
+1288,Tarek Zaki,53.0,1787.52,Giza,Unknown,2025-05-15,2.67,No,1787.52,Valid,Available,2.67,Valid
+1238,Hana Zaki,39.0,3523.0,Giza,Unknown,2025-01-01,2.65,No,"3,523",Valid,Available,2.65,Valid
+1345,Youssef Mansour,49.0,2201.77,Cairo,Sales,2020-01-11,1.18,Yes,"$2,201.77",Valid,Available,1.18,Valid
+1384,Mostafa Mostafa,54.0,2420.82,Mansoura,Unknown,2024-12-04,1.33,No,"$2,420.82",Valid,Available,1.33,Valid
+1201,Salma Saeed,20.0,,Giza,Operations,2022-02-11,4.11,Yes,,Missing or Invalid Format,Available,4.11,Valid
+1406,Hana Reda,38.0,1002.54,Cairo,IT,2024-09-16,2.74,No,"$1,002.54",Valid,Available,2.74,Valid
+1063,Omar Reda,48.0,2538.35,Alexandria,IT,2025-07-03,4.59,Yes,2538.35$,Valid,Available,4.59,Valid
+1225,Hana Samir,59.0,4210.0,Unknown,Operations,2022-03-20,2.07,Yes,"4,210",Valid,Available,2.07,Valid
+1287,Mahmoud Ali,24.0,1422.0,Alexandria,Finance,2024-01-20,2.06,No,"1,422",Valid,Available,2.06,Valid
+1291,Mostafa Reda,33.0,624.4,Unknown,Unknown,2025-08-07,3.2,No,$624.40,Valid,Available,3.2,Valid
+1127,Ali Adel,59.0,3689.17,Unknown,HR,2022-06-14,4.08,Unknown,3689.17$,Valid,Available,4.08,Valid
+1174,Mostafa Reda,58.0,3300.72,Alexandria,HR,2019-05-06,1.91,Yes,"$3,300.72",Valid,Available,1.91,Valid
+1292,Ali Mansour,37.0,3787.49,Tanta,HR,2023-12-05,2.33,No,3787.49,Valid,Available,2.33,Valid
+1069,Youssef Ibrahim,43.0,,Unknown,Operations,2021-08-02,2.98,No,5000000,Needs Investigation,Available,2.98,Valid
+1334,Ahmed Reda,25.0,2801.9,Cairo,HR,2020-09-08,,No,"$2,801.90",Valid,Available,,Missing or Invalid Format
+1213,Mostafa Saeed,44.0,3816.67,Mansoura,IT,2022-07-13,3.19,No,"$3,816.67",Valid,Available,3.19,Valid
+1204,Dina Nabil,42.0,2732.75,Unknown,HR,2023-08-12,,Yes,"$2,732.75",Valid,Available,,Missing or Invalid Format
+1447,Sara Ibrahim,58.0,3625.87,Giza,IT,2023-02-15,4.27,No,3625.87,Valid,Available,4.27,Valid
+1138,Salma Reda,28.0,636.39,Unknown,Sales,2022-08-03,3.63,No,636.39,Valid,Available,3.63,Valid
+1264,Mostafa Samir,28.0,3180.5,Alexandria,Finance,2024-03-28,4.3,Yes,"$3,180.50",Valid,Available,4.3,Valid
+1140,Mona Gamal,26.0,4486.0,Unknown,HR,2024-03-26,1.01,No,"4,486",Valid,Available,1.01,Valid
+1020,Unknown,21.0,,Cairo,Marketing,,15.0,Maybe,Pending,Missing or Invalid Format,Unknown,15.0,Statistical Outlier - Needs Review
+1437,Omar Fathy,21.0,,Cairo,Operations,2023-09-01,1.56,No,-1200,Invalid Non-positive Value,Available,1.56,Valid
+1217,Youssef Samir,45.0,4392.44,Giza,IT,2025-11-06,1.5,Unknown,4392.44$,Valid,Available,1.5,Valid
+1451,Nourhan Saeed,34.0,3037.86,Unknown,Unknown,2023-07-14,1.13,Yes,3037.86$,Valid,Available,1.13,Valid
+1425,Hana Reda,45.0,899.5,Unknown,IT,2023-08-12,1.54,Maybe,899.50$,Valid,Available,1.54,Valid
+1163,Laila Nabil,39.2780269058296,648.0,Alexandria,Operations,2023-03-09,3.4,No,648,Valid,Available,3.4,Valid
+1061,Omar Samir,26.0,,Cairo,Unknown,2022-02-21,4.84,Yes,,Missing or Invalid Format,Available,4.84,Valid
+1367,Mahmoud Nabil,25.0,2278.35,Alexandria,Marketing,2019-03-06,3.99,No,"$2,278.35",Valid,Available,3.99,Valid
+1073,Youssef Zaki,37.0,2339.42,Unknown,Finance,2025-05-17,3.55,No,2339.42$,Valid,Available,3.55,Valid
+1305,Dina Tarek,40.0,2606.4,Mansoura,Sales,2023-12-27,2.92,No,"$2,606.40",Valid,Available,2.92,Valid
+1234,Sara Tarek,40.0,3742.79,Alexandria,Unknown,2020-07-25,1.31,No,3742.79,Valid,Available,1.31,Valid
+1439,Ahmed Tarek,48.0,2560.26,Cairo,Finance,2021-02-07,1.05,Unknown,2560.26,Valid,Available,1.05,Valid
+1363,Nourhan Saeed,45.0,3227.65,Giza,Marketing,2022-07-09,1.82,No,"$3,227.65",Valid,Available,1.82,Valid
+1156,Sara Adel,51.0,1106.32,Mansoura,HR,2019-04-02,,Yes,1106.32,Valid,Available,,Missing or Invalid Format
+1003,Sara Mostafa,26.0,2814.03,Cairo,Unknown,2020-04-14,1.35,No,2814.03,Valid,Available,1.35,Valid
+1064,Karim Tarek,27.0,705.67,Cairo,Finance,2025-08-22,1.71,Yes,705.67$,Valid,Available,1.71,Valid
+1446,Dina Reda,39.2780269058296,2752.0,Cairo,IT,2021-04-16,2.99,No,"2,752",Valid,Available,2.99,Valid
+1206,Laila Samir,24.0,3455.28,Cairo,IT,2023-02-02,4.42,Unknown,3455.28,Valid,Available,4.42,Valid
+1166,Omar Fathy,41.0,2907.62,Cairo,HR,2022-12-04,4.88,No,2907.62,Valid,Available,4.88,Valid
+1090,Youssef Gamal,25.0,2196.0,Alexandria,IT,2019-09-24,2.89,No,"2,196",Valid,Available,2.89,Valid
+1221,Laila Khaled,27.0,4247.66,Giza,HR,2022-08-28,2.15,No,"$4,247.66",Valid,Available,2.15,Valid
+1154,Nourhan Tarek,38.0,3314.0,Cairo,Marketing,2023-03-27,3.03,No,"3,314",Valid,Available,3.03,Valid
+1382,Tarek Tarek,24.0,1120.04,Unknown,Unknown,2022-05-02,3.65,Yes,"$1,120.04",Valid,Available,3.65,Valid
+1427,Karim Ibrahim,39.2780269058296,3437.16,Cairo,IT,2023-10-10,4.93,Maybe,3437.16$,Valid,Available,4.93,Valid
+1400,Nourhan Ali,25.0,628.83,Cairo,Sales,2022-08-27,1.97,No,628.83,Valid,Available,1.97,Valid
+1413,Tarek Saeed,50.0,2872.0,Alexandria,HR,2023-06-07,1.5,Yes,"2,872",Valid,Available,1.5,Valid
+1319,Nourhan Samir,26.0,2337.01,Giza,Unknown,2024-07-28,3.5,No,2337.01,Valid,Available,3.5,Valid
+1205,Ali Hassan,26.0,,Cairo,Unknown,2021-10-25,2.75,Yes,999999,Needs Investigation,Available,2.75,Valid
+1023,Hana Nabil,29.0,826.96,Cairo,IT,2024-09-08,4.82,No,$826.96,Valid,Available,4.82,Valid
+1001,Youssef Ali,45.0,2986.23,Unknown,Unknown,2024-03-12,2.87,Yes,"$2,986.23",Valid,Available,2.87,Valid
+1216,Ahmed Gamal,30.0,,Unknown,Operations,2020-06-25,2.19,No,,Missing or Invalid Format,Available,2.19,Valid
+1269,Tarek Adel,21.0,3540.0,Mansoura,Unknown,2024-09-25,1.69,Yes,"3,540",Valid,Available,1.69,Valid
+1391,Mona Zaki,43.0,1608.97,Giza,Operations,,3.72,Yes,1608.97,Valid,Unknown,3.72,Valid
+1059,Ali Mansour,31.0,1041.63,Tanta,HR,2019-01-22,3.43,Maybe,1041.63,Valid,Available,3.43,Valid
+1499,Mostafa Tarek,37.0,822.69,Unknown,Unknown,2023-11-17,4.3,Unknown,822.69$,Valid,Available,4.3,Valid
+1030,Salma Saeed,29.0,4305.0,Alexandria,HR,2023-05-03,3.69,Yes,"4,305",Valid,Available,3.69,Valid
+1486,Nourhan Khaled,39.2780269058296,3639.98,Unknown,HR,2024-11-12,2.75,Yes,3639.98,Valid,Available,2.75,Valid
+1328,Nourhan Zaki,41.0,1097.52,Cairo,Sales,2025-11-11,4.75,Yes,1097.52,Valid,Available,4.75,Valid
+1009,Mona Saeed,26.0,2227.9,Cairo,HR,2025-11-22,3.81,Yes,2227.90,Valid,Available,3.81,Valid
+1123,Tarek Reda,39.2780269058296,1950.0,Cairo,Unknown,2019-06-01,1.56,Yes,"1,950",Valid,Available,1.56,Valid
+1102,Karim Reda,23.0,1890.47,Tanta,Unknown,2019-05-20,3.83,Yes,1890.47,Valid,Available,3.83,Valid
+1456,Mahmoud Adel,39.2780269058296,2029.55,Tanta,Operations,2025-08-28,1.42,Unknown,2029.55$,Valid,Available,1.42,Valid
+1207,Mostafa Mansour,37.0,2803.83,Unknown,Sales,2023-10-04,3.21,Maybe,"$2,803.83",Valid,Available,3.21,Valid
+1042,Ahmed Mostafa,37.0,1174.0,Cairo,Unknown,2022-08-05,2.39,Unknown,"1,174",Valid,Available,2.39,Valid
+1273,Hana Hassan,32.0,2053.0,Alexandria,Unknown,2025-08-12,4.87,No,"2,053",Valid,Available,4.87,Valid
+1045,Tarek Samir,37.0,3744.18,Cairo,HR,2025-08-22,2.48,No,3744.18,Valid,Available,2.48,Valid
+1112,Ali Adel,47.0,2676.0,Tanta,HR,2020-01-13,3.09,No,"2,676",Valid,Available,3.09,Valid
+1259,Hana Adel,23.0,1247.0,Giza,Unknown,2021-08-24,2.46,Yes,"1,247",Valid,Available,2.46,Valid
+1233,Karim Saeed,24.0,1696.05,Unknown,Sales,2019-06-06,1.28,No,1696.05$,Valid,Available,1.28,Valid
+1491,Mona Fathy,32.0,3733.0,Tanta,Unknown,2023-10-10,1.1,No,"3,733",Valid,Available,1.1,Valid
+1220,Ahmed Mostafa,25.0,3964.3,Unknown,HR,2021-11-10,2.24,No,3964.30,Valid,Available,2.24,Valid
+1470,Laila Samir,56.0,,Unknown,Unknown,2025-09-07,4.1,No,Pending,Missing or Invalid Format,Available,4.1,Valid
+1483,Nourhan Mostafa,53.0,4007.8,Cairo,Sales,2021-01-05,2.42,Unknown,"$4,007.80",Valid,Available,2.42,Valid
+1341,Mostafa Mostafa,55.0,1259.0,Giza,Unknown,2024-07-12,4.35,Yes,"1,259",Valid,Available,4.35,Valid
+1089,Omar Saeed,49.0,1461.0,Unknown,HR,2021-03-17,2.73,Yes,"$1,461.00",Valid,Available,2.73,Valid
+1379,Youssef Fathy,39.2780269058296,4052.0,Mansoura,Unknown,2022-06-28,4.91,Yes,"4,052",Valid,Available,4.91,Valid
+1490,Ali Mostafa,46.0,,Cairo,Unknown,2021-05-17,2.19,Unknown,,Missing or Invalid Format,Available,2.19,Valid
+1109,Unknown,27.0,2083.64,Mansoura,IT,2019-03-12,,No,2083.64,Valid,Available,,Missing or Invalid Format
+1248,Dina Saeed,42.0,,Alexandria,Marketing,2022-10-05,2.73,Yes,,Missing or Invalid Format,Available,2.73,Valid
+1046,Hana Mansour,27.0,3893.32,Unknown,IT,2021-03-15,2.51,No,3893.32$,Valid,Available,2.51,Valid
+1326,Karim Nabil,44.0,2197.72,Alexandria,Marketing,,3.92,No,2197.72$,Valid,Unknown,3.92,Valid
+1461,Mahmoud Ali,52.0,2285.25,Tanta,IT,2025-03-18,4.97,Yes,2285.25,Valid,Available,4.97,Valid
+1312,Sara Zaki,46.0,2420.24,Alexandria,HR,2019-03-16,2.6,Maybe,2420.24,Valid,Available,2.6,Valid
+1324,Mahmoud Zaki,47.0,2213.0,Alexandria,Unknown,2024-09-02,3.4,No,"2,213",Valid,Available,3.4,Valid
+1202,Salma Tarek,45.0,2855.36,Unknown,Sales,2022-12-11,4.79,Yes,2855.36$,Valid,Available,4.79,Valid
+1282,Hana Adel,38.0,4219.6,Unknown,Marketing,2025-03-11,1.31,Yes,"$4,219.60",Valid,Available,1.31,Valid
+1463,Salma Reda,36.0,1934.53,Unknown,Sales,2023-10-06,2.44,Yes,1934.53,Valid,Available,2.44,Valid
+1419,Youssef Reda,27.0,2728.11,Alexandria,Unknown,2022-08-03,2.34,No,2728.11,Valid,Available,2.34,Valid
+1428,Youssef Mansour,39.2780269058296,4485.28,Mansoura,Finance,2021-12-26,2.64,Yes,"$4,485.28",Valid,Available,2.64,Valid
+1005,Unknown,28.0,3607.95,Tanta,Marketing,2022-07-09,1.38,No,3607.95,Valid,Available,1.38,Valid
+1295,Mona Reda,29.0,1011.81,Alexandria,Marketing,2023-06-26,1.32,No,1011.81,Valid,Available,1.32,Valid
+1108,Tarek Gamal,58.0,3203.61,Cairo,IT,2025-03-13,2.19,No,"$3,203.61",Valid,Available,2.19,Valid
+1047,Ahmed Tarek,45.0,2915.0,Tanta,HR,2020-04-15,3.98,Yes,"2,915",Valid,Available,3.98,Valid
+1022,Mona Samir,50.0,3086.0,Unknown,IT,2024-03-17,2.76,No,"3,086",Valid,Available,2.76,Valid
+1230,Ali Hassan,53.0,916.0,Giza,Unknown,2025-03-04,4.15,Yes,916,Valid,Available,4.15,Valid
+1286,Hana Saeed,39.2780269058296,1579.56,Giza,Unknown,2023-10-20,1.16,Yes,"$1,579.56",Valid,Available,1.16,Valid
+1471,Laila Fathy,55.0,2888.32,Unknown,Sales,2019-10-20,2.01,No,2888.32,Valid,Available,2.01,Valid
+1198,Ahmed Zaki,49.0,4358.0,Tanta,Sales,2025-12-16,1.53,No,"4,358",Valid,Available,1.53,Valid
+1222,Salma Ali,48.0,866.58,Cairo,IT,2021-06-05,,No,866.58$,Valid,Available,,Missing or Invalid Format
+1374,Dina Mostafa,39.2780269058296,2176.54,Unknown,IT,2022-01-15,2.14,Yes,2176.54,Valid,Available,2.14,Valid
+1260,Mona Nabil,51.0,898.0,Giza,Marketing,2025-07-11,1.62,Yes,898,Valid,Available,1.62,Valid
+1285,Karim Fathy,55.0,,Cairo,Sales,2025-12-02,3.63,Unknown,-1200,Invalid Non-positive Value,Available,3.63,Valid
+1168,Tarek Saeed,34.0,1695.0,Cairo,Sales,2019-08-11,8.0,No,"1,695",Valid,Available,8.0,Statistical Outlier - Needs Review
+1176,Mostafa Adel,20.0,626.17,Unknown,Unknown,2024-05-08,3.32,Yes,626.17$,Valid,Available,3.32,Valid
+1333,Hana Samir,59.0,3613.42,Alexandria,IT,2022-09-15,3.68,No,3613.42,Valid,Available,3.68,Valid
+1101,Ali Reda,45.0,971.52,Unknown,Operations,2020-03-05,4.09,No,971.52,Valid,Available,4.09,Valid
+1137,Ali Nabil,39.2780269058296,2573.0,Unknown,Sales,2023-01-24,3.26,Unknown,"2,573",Valid,Available,3.26,Valid
+1436,Hana Mansour,35.0,1513.87,Tanta,IT,2021-02-24,4.43,No,1513.87$,Valid,Available,4.43,Valid
+1055,Nourhan Khaled,39.2780269058296,3449.14,Alexandria,IT,2025-11-04,2.25,Yes,"$3,449.14",Valid,Available,2.25,Valid
+1338,Ahmed Khaled,50.0,843.48,Alexandria,Finance,2020-12-16,3.18,Unknown,843.48$,Valid,Available,3.18,Valid
+1113,Hana Tarek,56.0,939.45,Cairo,Unknown,,-1.5,No,$939.45,Valid,Unknown,-1.5,Needs Investigation - Negative Value
+1037,Ali Mansour,38.0,2866.53,Cairo,Unknown,2020-11-13,,Yes,2866.53,Valid,Available,,Missing or Invalid Format
+1007,Salma Saeed,39.2780269058296,2583.43,Alexandria,Marketing,2025-11-04,,Yes,"$2,583.43",Valid,Available,,Missing or Invalid Format
+1306,Mahmoud Tarek,31.0,4007.11,Alexandria,HR,2020-05-15,3.69,Yes,4007.11$,Valid,Available,3.69,Valid
+1164,Nourhan Hassan,42.0,1322.79,Unknown,IT,2022-03-11,3.29,Yes,1322.79$,Valid,Available,3.29,Valid
+1296,Mostafa Tarek,50.0,3570.54,Unknown,HR,2020-11-20,2.32,Yes,3570.54,Valid,Available,2.32,Valid
+1455,Salma Mostafa,39.2780269058296,3135.99,Alexandria,Unknown,2020-02-28,4.56,Yes,3135.99$,Valid,Available,4.56,Valid
+1386,Ali Khaled,34.0,,Alexandria,HR,2022-07-25,,Yes,999999,Needs Investigation,Available,,Missing or Invalid Format
+1358,Salma Ali,22.0,2617.44,Mansoura,Marketing,2025-10-01,,No,2617.44,Valid,Available,,Missing or Invalid Format
+1239,Sara Hassan,21.0,2676.77,Cairo,Sales,2023-07-24,1.46,No,2676.77,Valid,Available,1.46,Valid
+1188,Ali Saeed,36.0,1040.43,Tanta,Unknown,2022-02-02,2.18,No,"$1,040.43",Valid,Available,2.18,Valid
+1256,Dina Saeed,58.0,906.38,Giza,Unknown,2024-04-08,1.34,Yes,906.38$,Valid,Available,1.34,Valid
+1181,Salma Hassan,44.0,1385.12,Giza,Unknown,2023-04-22,3.37,Yes,1385.12,Valid,Available,3.37,Valid
+1145,Youssef Khaled,46.0,3883.54,Alexandria,IT,2023-04-06,15.0,No,3883.54,Valid,Available,15.0,Statistical Outlier - Needs Review
+1449,Hana Ibrahim,28.0,3221.03,Unknown,Sales,2021-11-17,3.91,Yes,3221.03$,Valid,Available,3.91,Valid
+1026,Nourhan Nabil,44.0,4283.0,Unknown,HR,2020-03-28,3.18,Yes,"4,283",Valid,Available,3.18,Valid
+1098,Omar Zaki,49.0,1393.96,Unknown,IT,2025-10-24,3.94,Unknown,1393.96$,Valid,Available,3.94,Valid
+1199,Youssef Fathy,54.0,2298.0,Alexandria,Operations,2020-07-20,1.01,No,"2,298",Valid,Available,1.01,Valid
+1281,Omar Mansour,35.0,2099.98,Alexandria,Finance,2024-05-22,3.13,No,2099.98,Valid,Available,3.13,Valid
+1485,Hana Gamal,44.0,1361.9,Tanta,Operations,2024-01-06,1.8,Unknown,1361.90$,Valid,Available,1.8,Valid
+1432,Hana Ali,26.0,2359.0,Cairo,Unknown,2022-10-17,2.0,Unknown,"2,359",Valid,Available,2.0,Valid
+1088,Mona Gamal,32.0,,Cairo,Sales,2021-11-26,2.09,Unknown,,Missing or Invalid Format,Available,2.09,Valid
+1257,Dina Mansour,47.0,1717.43,Mansoura,HR,2023-10-17,3.48,Maybe,1717.43$,Valid,Available,3.48,Valid
+1110,Hana Hassan,41.0,2624.42,Unknown,Sales,2019-12-05,1.98,Yes,"$2,624.42",Valid,Available,1.98,Valid
+1322,Tarek Zaki,27.0,,Mansoura,Sales,2023-12-01,4.37,No,-1200,Invalid Non-positive Value,Available,4.37,Valid
+1408,Ali Samir,59.0,1628.0,Unknown,HR,2024-10-11,2.63,Yes,"1,628",Valid,Available,2.63,Valid
+1329,Ahmed Nabil,47.0,1419.42,Giza,HR,2020-04-27,3.98,No,1419.42$,Valid,Available,3.98,Valid
+1195,Sara Mansour,27.0,2224.37,Alexandria,IT,2019-06-11,1.86,Unknown,2224.37,Valid,Available,1.86,Valid
+1348,Karim Adel,36.0,3526.0,Giza,IT,2020-06-13,3.7,No,"3,526",Valid,Available,3.7,Valid
+1489,Nourhan Ali,40.0,1792.0,Unknown,Sales,2019-01-24,1.17,No,"1,792",Valid,Available,1.17,Valid
+1060,Tarek Fathy,46.0,2152.86,Tanta,Unknown,2025-02-27,3.35,No,2152.86,Valid,Available,3.35,Valid
+1043,Mahmoud Khaled,12.0,,Giza,HR,2021-03-27,3.41,Yes,999999,Needs Investigation,Available,3.41,Valid
+1067,Youssef Zaki,42.0,1045.53,Giza,Unknown,2019-02-19,3.17,Unknown,"$1,045.53",Valid,Available,3.17,Valid
+1272,Mona Samir,56.0,640.0,Cairo,Operations,2022-03-26,1.32,No,640,Valid,Available,1.32,Valid
+1412,Hana Mansour,45.0,1548.4,Giza,Sales,2021-06-21,3.06,Unknown,1548.40,Valid,Available,3.06,Valid
+1355,Ahmed Tarek,27.0,4381.5,Alexandria,Marketing,2019-05-02,3.03,Yes,4381.50,Valid,Available,3.03,Valid
+1081,Omar Adel,55.0,3314.0,Cairo,HR,2023-09-09,1.37,No,"3,314",Valid,Available,1.37,Valid
+1375,Dina Khaled,36.0,4206.1,Mansoura,Finance,2023-10-22,1.88,No,4206.10,Valid,Available,1.88,Valid
+1237,Karim Mostafa,26.0,1757.47,Cairo,IT,2020-03-14,1.42,Yes,"$1,757.47",Valid,Available,1.42,Valid
+1155,Nourhan Nabil,57.0,2999.66,Cairo,Operations,2024-07-16,4.94,Yes,"$2,999.66",Valid,Available,4.94,Valid
+1496,Tarek Samir,29.0,1693.77,Unknown,Sales,,4.62,Unknown,1693.77$,Valid,Unknown,4.62,Valid
+1279,Mostafa Saeed,50.0,4381.92,Giza,IT,,,No,4381.92,Valid,Unknown,,Missing or Invalid Format
+1210,Ahmed Hassan,40.0,,Unknown,Unknown,2023-10-01,3.72,No,-1200,Invalid Non-positive Value,Available,3.72,Valid
+1121,Sara Saeed,39.2780269058296,2085.55,Unknown,Operations,2021-03-20,3.4,No,"$2,085.55",Valid,Available,3.4,Valid
+1218,Ahmed Hassan,39.2780269058296,1909.0,Alexandria,HR,2019-12-16,3.2,Yes,"1,909",Valid,Available,3.2,Valid
+1148,Tarek Nabil,47.0,4109.35,Giza,Unknown,2025-07-21,4.15,Unknown,"$4,109.35",Valid,Available,4.15,Valid
+1274,Omar Fathy,29.0,3540.09,Cairo,HR,2021-10-27,2.85,No,"$3,540.09",Valid,Available,2.85,Valid
+1050,Dina Mostafa,22.0,2829.29,Unknown,Unknown,2020-06-04,3.94,No,2829.29$,Valid,Available,3.94,Valid
+1075,Nourhan Hassan,38.0,814.04,Cairo,Unknown,2019-08-03,1.31,Yes,814.04$,Valid,Available,1.31,Valid
+1298,Karim Hassan,39.0,,Unknown,Unknown,2022-03-10,3.41,Yes,-1200,Invalid Non-positive Value,Available,3.41,Valid
+1012,Mahmoud Samir,20.0,1458.94,Cairo,HR,2025-04-09,3.07,No,"$1,458.94",Valid,Available,3.07,Valid
+1252,Unknown,55.0,2217.78,Tanta,HR,2023-03-11,2.56,Yes,2217.78,Valid,Available,2.56,Valid
+1343,Nourhan Adel,34.0,876.57,Cairo,HR,2025-03-15,4.1,Unknown,876.57$,Valid,Available,4.1,Valid
+1185,Ali Reda,39.2780269058296,,Alexandria,Unknown,2024-05-16,2.12,No,,Missing or Invalid Format,Available,2.12,Valid
+1347,Laila Samir,58.0,4017.15,Cairo,IT,2022-04-18,3.49,No,4017.15$,Valid,Available,3.49,Valid
+1197,Unknown,39.2780269058296,989.48,Unknown,Sales,2020-06-17,1.13,Yes,$989.48,Valid,Available,1.13,Valid
+1186,Dina Reda,28.0,950.27,Giza,HR,2019-05-01,4.01,Yes,$950.27,Valid,Available,4.01,Valid
+1183,Laila Reda,58.0,2794.58,Unknown,Unknown,2021-02-17,2.82,No,2794.58$,Valid,Available,2.82,Valid
+1308,Tarek Samir,42.0,1482.0,Tanta,Unknown,2020-07-11,1.34,Yes,"1,482",Valid,Available,1.34,Valid
+1122,Laila Gamal,57.0,2554.5,Tanta,Sales,2021-08-10,1.57,No,2554.50,Valid,Available,1.57,Valid
+1434,Ali Hassan,55.0,928.0,Unknown,Sales,2019-03-03,1.7,Yes,928,Valid,Available,1.7,Valid
+1124,Mona Khaled,45.0,1074.87,Cairo,HR,2022-12-12,3.38,Maybe,1074.87,Valid,Available,3.38,Valid
+1091,Dina Ibrahim,12.0,3567.99,Unknown,Unknown,,1.74,Maybe,3567.99$,Valid,Unknown,1.74,Valid
+1209,Tarek Saeed,40.0,,Cairo,IT,2020-01-18,3.26,No,0,Invalid Non-positive Value,Available,3.26,Valid
+1025,Hana Fathy,56.0,2292.02,Tanta,Unknown,2022-02-20,,No,2292.02$,Valid,Available,,Missing or Invalid Format
+1421,Sara Nabil,59.0,,Alexandria,Unknown,2022-03-09,1.65,Yes,,Missing or Invalid Format,Available,1.65,Valid
+1353,Mahmoud Saeed,20.0,4245.7,Cairo,Operations,2025-12-21,4.51,Unknown,4245.70$,Valid,Available,4.51,Valid
+1467,Mahmoud Reda,53.0,3189.65,Giza,Finance,2024-11-25,3.33,Yes,3189.65,Valid,Available,3.33,Valid
+1356,Dina Saeed,23.0,1169.48,Mansoura,Marketing,2020-02-11,3.25,Yes,1169.48,Valid,Available,3.25,Valid
+1072,Hana Hassan,37.0,3349.0,Tanta,Operations,2021-02-05,2.09,Yes,"3,349",Valid,Available,2.09,Valid
+1243,Mostafa Adel,49.0,873.01,Giza,Unknown,2022-11-28,,No,$873.01,Valid,Available,,Missing or Invalid Format
+1389,Ali Gamal,30.0,4144.58,Tanta,Unknown,2025-08-14,,Yes,4144.58$,Valid,Available,,Missing or Invalid Format
+1270,Hana Mansour,51.0,1524.04,Alexandria,Sales,2024-06-18,,Yes,1524.04,Valid,Available,,Missing or Invalid Format
+1381,Laila Khaled,24.0,783.0,Mansoura,Marketing,2022-05-03,1.72,Yes,783,Valid,Available,1.72,Valid
+1106,Laila Nabil,54.0,4416.66,Tanta,IT,2020-08-15,1.45,No,4416.66$,Valid,Available,1.45,Valid
+1146,Ahmed Mostafa,39.2780269058296,2980.0,Mansoura,HR,2022-05-24,,No,"2,980",Valid,Available,,Missing or Invalid Format
+1077,Ali Hassan,59.0,,Unknown,IT,2023-12-25,4.94,No,,Missing or Invalid Format,Available,4.94,Valid
+1078,Mostafa Tarek,50.0,,Unknown,Finance,2022-02-05,4.64,Maybe,,Missing or Invalid Format,Available,4.64,Valid
+1191,Karim Mostafa,51.0,1121.93,Unknown,Operations,2025-09-17,3.86,Yes,"$1,121.93",Valid,Available,3.86,Valid
+1481,Ahmed Adel,34.0,2760.48,Unknown,HR,2023-01-22,3.31,Yes,"$2,760.48",Valid,Available,3.31,Valid
+1117,Laila Fathy,56.0,,Alexandria,HR,2019-11-06,2.77,No,,Missing or Invalid Format,Available,2.77,Valid
+1411,Ali Fathy,46.0,1088.48,Cairo,Sales,2025-08-16,4.48,No,1088.48$,Valid,Available,4.48,Valid
+1224,Sara Samir,39.2780269058296,1340.0,Mansoura,IT,2022-07-27,2.93,Yes,"1,340",Valid,Available,2.93,Valid
+1082,Mahmoud Zaki,45.0,738.15,Giza,Operations,2021-02-24,2.04,Yes,738.15$,Valid,Available,2.04,Valid
+1435,Tarek Mansour,47.0,,Cairo,Unknown,2020-05-13,2.56,Yes,,Missing or Invalid Format,Available,2.56,Valid
+1352,Mostafa Mansour,12.0,680.96,Unknown,IT,2023-06-05,1.99,Yes,$680.96,Valid,Available,1.99,Valid
+1364,Tarek Saeed,24.0,4332.83,Unknown,IT,2022-01-13,2.79,No,"$4,332.83",Valid,Available,2.79,Valid
+1095,Dina Fathy,31.0,,Alexandria,Operations,2025-09-18,3.86,Unknown,0,Invalid Non-positive Value,Available,3.86,Valid
+1162,Laila Ibrahim,23.0,3739.0,Unknown,Marketing,2019-11-28,3.54,Yes,"3,739",Valid,Available,3.54,Valid
+1479,Unknown,39.2780269058296,1507.16,Giza,Sales,,3.68,Unknown,1507.16$,Valid,Unknown,3.68,Valid
+1179,Mahmoud Reda,52.0,2711.49,Mansoura,IT,2023-06-21,2.42,Yes,2711.49,Valid,Available,2.42,Valid
+1350,Youssef Fathy,32.0,1075.33,Alexandria,Finance,,1.55,Maybe,"$1,075.33",Valid,Unknown,1.55,Valid
