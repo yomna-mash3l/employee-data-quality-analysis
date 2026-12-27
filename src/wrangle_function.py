@@ -196,9 +196,3 @@ def wrangle(path):
     )
 
     return df
-
-
-path = r"D:\2-NTI\M5. Data Perparation\project python\employees_dataset.csv"
-
-d = wrangle(path)
-d.info()
